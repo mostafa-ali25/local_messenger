@@ -1,0 +1,38 @@
+.DraftAction__button {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.4);
+  fill: rgba(var(--center-channel-color-rgb), 0.4);
+}
+.DraftAction__button:hover, .DraftAction__button:active, .DraftAction__button--active {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+}
+.DraftAction__button span {
+  display: flex;
+}
+.DraftAction .DraftAction__button--delete:hover, .DraftAction .DraftAction__button--delete:active, .DraftAction .DraftAction__button--delete--active {
+  background: rgba(var(--dnd-indicator-rgb), 0.08);
+}
+.DraftAction .icon {
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  fill: rgba(var(--center-channel-color-rgb), 0.64);
+}
+.DraftAction .icon:hover {
+  color: rgba(var(--center-channel-color-rgb), 0.8);
+  fill: rgba(var(--center-channel-color-rgb), 0.8);
+}
+.DraftAction .icon-trash-can-outline,
+.DraftAction .icon-trash-can-outline:hover {
+  color: var(--dnd-indicator);
+  fill: var(--dnd-indicator);
+}
+
+.DraftAction + .DraftAction {
+  padding-left: 5px;
+}/*# sourceMappingURL=action.css.map */

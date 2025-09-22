@@ -1,0 +1,68 @@
+.Accordion {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.Accordion .accordion-card {
+  box-sizing: border-box;
+  border: 1px solid rgba(var(--center-channel-color-rgb) 0.08);
+  border-radius: 4px;
+  background: var(--center-channel-bg);
+  box-shadow: var(--elevation-1);
+}
+.Accordion .accordion-card .accordion-card:not(:first-of-type) {
+  border-top: 0;
+}
+.Accordion .accordion-card .accordion-card-header {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 15px 20px;
+  border: 0;
+  background-color: var(--center-channel-bg);
+  font-size: 18px;
+  font-weight: 400;
+}
+.Accordion .accordion-card .accordion-card-header__icon {
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 15%;
+  padding: 5px;
+}
+.Accordion .accordion-card .accordion-card-header__body {
+  display: flex;
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 80%;
+  flex-direction: column;
+  padding: 5px;
+}
+.Accordion .accordion-card .accordion-card-header__body__title {
+  width: 100%;
+  margin: 0;
+}
+.Accordion .accordion-card .accordion-card-header__body__description {
+  width: 100%;
+  margin: 0;
+}
+.Accordion .accordion-card .accordion-card-header__chevron {
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 5%;
+  padding: 5px;
+  margin-left: auto;
+  opacity: 0.5;
+}
+.Accordion .accordion-card.active .accordion-card-header__chevron {
+  transform: rotate(-180deg);
+}
+.Accordion .accordion-card .accordion-card-container {
+  overflow: hidden;
+  transition: height 0.2s ease-in-out;
+}
+.Accordion .accordion-card .accordion-card-container__content {
+  padding: 15px 20px;
+  border-top: 1px solid rgba(var(--center-channel-color-rgb) 0.04);
+}/*# sourceMappingURL=accordion.css.map */

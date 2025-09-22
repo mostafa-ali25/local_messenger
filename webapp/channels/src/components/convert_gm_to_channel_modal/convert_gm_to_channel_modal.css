@@ -1,0 +1,47 @@
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: visible;
+  transition: height 200ms ease;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body.multi-team {
+  min-height: 340px;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body.single-team {
+  height: 230px;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body.loading {
+  height: 152px;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body.error {
+  height: unset;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body .new-channel-modal__url {
+  margin-top: -20px;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body .loadingIndicator {
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin: 36px auto 48px;
+  font-size: 32px;
+}
+#convert-gm-to-channel-modal .convert-gm-to-channel-modal-body .conversion-error {
+  color: var(--error-text);
+}
+#convert-gm-to-channel-modal .DropDown__menu {
+  z-index: 999;
+  max-height: 120px;
+}
+#convert-gm-to-channel-modal .DropDown__menu-list {
+  z-index: 999;
+  max-height: 120px;
+}
+#convert-gm-to-channel-modal .modal-body {
+  overflow: visible;
+}
+#convert-gm-to-channel-modal .GenericModal__button.delete.disabled {
+  color: var(--button-color) !important;
+  opacity: 0.65;
+}/*# sourceMappingURL=convert_gm_to_channel_modal.css.map */

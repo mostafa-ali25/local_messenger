@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useMemo} from 'react';
@@ -274,7 +274,7 @@ export const useHandleOnBoardingTaskTrigger = () => {
                 value: 'true',
             }];
             dispatch(savePreferences(currentUserId, preferences));
-            window.open('https://mattermost.com/download#desktop', '_blank', 'noopener,noreferrer');
+            window.open('https://arabot.io/download#desktop', '_blank', 'noopener,noreferrer');
             break;
         }
         case OnboardingTasksName.START_TRIAL: {

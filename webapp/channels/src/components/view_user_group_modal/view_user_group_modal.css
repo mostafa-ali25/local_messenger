@@ -1,0 +1,91 @@
+.view-user-groups-modal .modal-content .modal-header {
+  overflow: visible;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.view-user-groups-modal .modal-content .modal-header .modal-title {
+  margin-left: 16px;
+}
+.view-user-groups-modal .modal-content .modal-header .modal-title i {
+  margin-left: 5px;
+  color: rgba(var(--center-channel-color-rgb), 0.56);
+}
+.view-user-groups-modal .modal-content .modal-header .details-action .MenuWrapper {
+  margin-left: auto;
+}
+.view-user-groups-modal .modal-body {
+  overflow: visible;
+}
+.view-user-groups-modal .modal-body .no-results__wrapper {
+  padding-bottom: 60px;
+}
+.view-user-groups-modal .modal-body .group-mention-name {
+  margin: -24px 0 24px 6px;
+}
+.view-user-groups-modal .modal-body .group-mention-name span.group-name {
+  margin-left: 70px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+  line-height: 12px;
+}
+.view-user-groups-modal .modal-body .group-mention-name span.group-source span {
+  padding: 0 4px;
+  border-radius: 4px;
+  margin-left: 8px;
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+  font-size: 10px;
+  line-height: 16px;
+}
+.view-user-groups-modal .modal-body .user-groups-search {
+  margin-bottom: 24px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list {
+  max-height: 450px;
+  padding-bottom: 16px;
+  border-top: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+  overflow-y: scroll;
+  overflow-y: overlay;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list::-webkit-scrollbar {
+  width: 20px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0);
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list::-webkit-scrollbar-thumb {
+  border: 8px rgba(0, 0, 0, 0) solid;
+  border-radius: 9999px;
+  background: rgba(var(--center-channel-color-rgb), 0.24);
+  background-clip: padding-box;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list h2.group-member-count {
+  padding: 0 32px;
+  margin: 16px 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row {
+  display: flex;
+  align-items: center;
+  padding: 8px 32px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row .group-member-name {
+  padding-left: 12px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row .group-member-username {
+  padding-left: 6px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+  line-height: 18px;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row button.remove-group-member {
+  margin-right: 0;
+  margin-left: auto;
+  opacity: 0;
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row:hover, .view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row:focus-within {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+}
+.view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row:hover button.remove-group-member, .view-user-groups-modal .modal-body .user-groups-modal__content.group-member-list .group-member-row:focus-within button.remove-group-member {
+  opacity: 1;
+}/*# sourceMappingURL=view_user_group_modal.css.map */

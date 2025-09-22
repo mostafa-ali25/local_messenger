@@ -1,0 +1,6 @@
+.AutoHeight {
+  display: block;
+}
+.AutoHeight > div {
+  display: block;
+}/*# sourceMappingURL=auto_height_switcher.css.map */

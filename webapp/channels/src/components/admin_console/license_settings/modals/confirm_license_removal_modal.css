@@ -1,0 +1,49 @@
+.ConfirmLicenseRemovalModal .modal-header button.close span {
+  color: rgba(63, 67, 80, 0.75) !important;
+}
+.ConfirmLicenseRemovalModal .modal-body {
+  padding-top: 0 !important;
+  padding-bottom: 40px !important;
+}
+.ConfirmLicenseRemovalModal .content-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.ConfirmLicenseRemovalModal .content-body .title {
+  margin: 10px 0;
+  color: var(--sys-denim-center-channel-text);
+  font-family: Metropolis;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.ConfirmLicenseRemovalModal .content-body .subtitle {
+  width: 90%;
+  color: var(--sys-denim-center-channel-text);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 20px;
+  text-align: center;
+}
+.ConfirmLicenseRemovalModal .content-body .alert-svg {
+  margin-bottom: 15px;
+}
+.ConfirmLicenseRemovalModal .content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.ConfirmLicenseRemovalModal .content-footer button {
+  height: 40px;
+  border-radius: 4px;
+  margin-top: 15px !important;
+  margin-left: 10px;
+}
+.ConfirmLicenseRemovalModal .modal-footer {
+  border-top: none !important;
+  background: none !important;
+}/*# sourceMappingURL=confirm_license_removal_modal.css.map */

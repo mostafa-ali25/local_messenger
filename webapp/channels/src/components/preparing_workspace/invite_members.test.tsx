@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -16,11 +16,11 @@ describe('InviteMembers component', () => {
     beforeEach(() => {
         defaultProps = {
             disableEdits: false,
-            browserSiteUrl: 'https://my-org.mattermost.com',
-            formUrl: 'https://my-org.mattermost.com/signup',
+            browserSiteUrl: 'https://my-org.arabot.io',
+            formUrl: 'https://my-org.arabot.io/signup',
             teamInviteId: '1234',
             className: 'test-class',
-            configSiteUrl: 'https://my-org.mattermost.com/config',
+            configSiteUrl: 'https://my-org.arabot.io/config',
             onPageView: jest.fn(),
             previous: <div>{'Previous step'}</div>,
             next: jest.fn(),
@@ -56,7 +56,7 @@ describe('InviteMembers component', () => {
         const inviteLink = screen.getByTestId('shareLinkInput');
         expect(inviteLink).toHaveAttribute(
             'value',
-            'https://my-org.mattermost.com/config/signup_user_complete/?id=1234',
+            'https://my-org.arabot.io/config/signup_user_complete/?id=1234',
         );
     });
 

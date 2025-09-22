@@ -1,0 +1,41 @@
+.ProductLimitCard {
+  width: 208px;
+  flex: 0 0 auto;
+  padding: 22px 0 42px 16px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  margin-right: 8px;
+}
+.ProductLimitCard--full-width {
+  width: auto;
+  padding-right: 16px;
+  margin-right: 0;
+}
+.ProductLimitCard:last-child {
+  margin-right: 0;
+}
+.ProductLimitCard__name {
+  padding-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ProductLimitCard__name i::before {
+  margin-left: 0;
+}
+.ProductLimitCard__status {
+  padding-bottom: 8px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+}
+.ProductLimitCard__status--exceeded {
+  color: var(--dnd-indicator);
+  font-weight: 600;
+}
+.ProductLimitCard__status--exceeded .icon {
+  margin-right: 8px;
+  font-size: 12px;
+  font-weight: 400;
+}
+.ProductLimitCard__status--exceeded .icon::before {
+  margin: 0;
+}/*# sourceMappingURL=limit_card.css.map */

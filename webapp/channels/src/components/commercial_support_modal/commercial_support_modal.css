@@ -1,0 +1,31 @@
+.CommercialSupportModal {
+  padding: 0 32px 32px 32px;
+}
+.CommercialSupportModal .DownloadSupportPacket {
+  margin-top: 20px;
+}
+.CommercialSupportModal .AlertBanner {
+  margin-top: 20px;
+}
+.CommercialSupportModal__packet_contents_download {
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+.CommercialSupportModal__options_checkbox_label {
+  padding-left: 12px;
+  font-weight: 500;
+}
+
+.modal-header .modal-title {
+  font-family: Metropolis, sans-serif;
+  font-weight: 600 !important;
+}
+
+.CommercialSupportModal__error {
+  margin-top: 12px;
+}
+.CommercialSupportModal__error .error-text {
+  display: inline-block;
+  color: var(--error-text);
+  word-break: break-word;
+}/*# sourceMappingURL=commercial_support_modal.css.map */

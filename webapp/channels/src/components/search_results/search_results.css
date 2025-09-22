@@ -1,0 +1,21 @@
+.SearchResults .messages-or-files .active {
+  background-color: rgba(var(--buton-bg-rgb), 0.08);
+}
+.SearchResults .messages-or-files a {
+  padding: 4px 12px;
+  margin-left: 10px;
+  text-decoration: none;
+}
+.SearchResults .channel-files__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 14px;
+}
+.SearchResults .channel-files__header .channel-files__title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.SearchResults .channel-files-container {
+  padding-top: 0;
+}/*# sourceMappingURL=search_results.css.map */

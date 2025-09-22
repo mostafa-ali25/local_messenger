@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import * as ThemeUtils from 'mattermost-redux/utils/theme_utils';
@@ -158,16 +158,16 @@ describe('getContrastingSimpleColor', () => {
 
     // Test for more realistic use cases
     it('should return appropriate contrast colors for common UI colors', () => {
-        // Mattermost denim blue
+        // Wassl denim blue
         expect(getContrastingSimpleColor('#1e325c')).toBe('#FFFFFF');
 
-        // Mattermost Onyx grey
+        // Wassl Onyx grey
         expect(getContrastingSimpleColor('#202228')).toBe('#FFFFFF');
 
-        // Mattermost Indigo blue
+        // Wassl Indigo blue
         expect(getContrastingSimpleColor('#151e32')).toBe('#FFFFFF');
 
-        // Mattermost quartz white
+        // Wassl quartz white
         expect(getContrastingSimpleColor('#f4f4f6')).toBe('#000000');
     });
 });

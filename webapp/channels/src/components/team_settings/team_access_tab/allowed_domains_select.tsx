@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
@@ -65,7 +65,7 @@ const AllowedDomainsSelect = ({allowedDomains, setAllowedDomains, setHasChanges,
             {showAllowedDomains &&
             <SelectTextInput
                 id='allowedDomains'
-                placeholder={formatMessage({id: 'general_tab.AllowedDomainsExample', defaultMessage: 'corp.mattermost.com, mattermost.com'})}
+                placeholder={formatMessage({id: 'general_tab.AllowedDomainsExample', defaultMessage: 'corp.arabot.io, arabot.io'})}
                 aria-label={formatMessage({id: 'general_tab.allowedDomains.ariaLabel', defaultMessage: 'Allowed Domains'})}
                 value={allowedDomains}
                 onChange={handleOnChangeDomains}

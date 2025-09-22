@@ -1,0 +1,15 @@
+.PlanDetailsFeature {
+  margin-top: 12px;
+  color: var(--sys-center-channel-color);
+  line-height: 16px;
+}
+.PlanDetailsFeature i {
+  font-size: 14.4px;
+}
+.PlanDetailsFeature i::before {
+  margin: 0;
+}
+.PlanDetailsFeature span {
+  margin-left: 8px;
+  font-size: 12px;
+}/*# sourceMappingURL=feature_list.css.map */

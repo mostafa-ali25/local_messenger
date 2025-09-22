@@ -1,0 +1,10 @@
+.image_preview__image {
+  max-height: calc(100vh - 168px);
+  border-radius: 8px;
+  cursor: default;
+}
+@media screen and (max-width: 768px) {
+  .image_preview__image {
+    border-radius: 0;
+  }
+}/*# sourceMappingURL=image_preview.css.map */

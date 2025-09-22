@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -31,7 +31,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from Wassl'
             />
         ),
         body: (
@@ -41,7 +41,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://api.mattermost.com/#tag/APIv3-Deprecation'
+                            href='https://api.arabot.io/#tag/APIv3-Deprecation'
                             location='system_notices'
                         >
                             {msg}
@@ -64,13 +64,13 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from Wassl'
             />
         ),
         body: (
             <FormattedMessage
                 id='system_notice.body.permissions'
-                defaultMessage='Some policy and permission System Console settings have moved with the release of <link>advanced permissions</link> into Mattermost Free and Professional.'
+                defaultMessage='Some policy and permission System Console settings have moved with the release of <link>advanced permissions</link> into Wassl Free and Professional.'
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
@@ -103,7 +103,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from Wassl'
             />
         ),
         body: (
@@ -113,7 +113,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://mattermost.com/performance'
+                            href='https://arabot.io/performance'
                             location='system_notices'
                         >
                             {msg}
@@ -147,7 +147,7 @@ const notices: Notice[] = [
         title: (
             <FormattedMessage
                 id='system_notice.title'
-                defaultMessage='Notice from Mattermost'
+                defaultMessage='Notice from Wassl'
             />
         ),
         allowForget: false,
@@ -158,7 +158,7 @@ const notices: Notice[] = [
                 values={{
                     link: (msg: React.ReactNode) => (
                         <ExternalLink
-                            href='https://forum.mattermost.com/t/mattermost-is-dropping-support-for-internet-explorer-ie11-in-v5-16/7575'
+                            href='https://forum.arabot.io/t/mattermost-is-dropping-support-for-internet-explorer-ie11-in-v5-16/7575'
                             location='system_notices'
                         >
                             {msg}

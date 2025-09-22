@@ -1,0 +1,190 @@
+.error, .Input_container .Input___error {
+  color: var(--error-text);
+}
+
+.info {
+  color: var(--sidebar-text-active-border);
+}
+
+.warning, .Input_container .Input___warning {
+  color: var(--away-indicator-dark);
+}
+
+.success, .Input_container .Input___success {
+  color: var(--online-indicator);
+}
+
+.Input_container {
+  width: 100%;
+}
+.Input_container textarea {
+  resize: none;
+}
+.Input_container .Input {
+  position: relative;
+  left: 0;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  box-shadow: none;
+  color: var(--center-channel-color);
+  font-size: 14px;
+  line-height: 20px;
+  outline: 0;
+}
+.Input_container .Input::-moz-placeholder {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.Input_container .Input::placeholder {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.Input_container .Input.Input__focus {
+  box-shadow: none;
+}
+.Input_container .Input.large {
+  height: 42px;
+  font-size: 16px;
+  line-height: 24px;
+}
+.Input_container .Input_wrapper {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  padding: 0 16px;
+  margin: 2px 0;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 14px;
+  line-height: 20px;
+}
+.Input_container .Input_wrapper > :not(:first-child) {
+  margin-left: 8px;
+}
+.Input_container .Input_wrapper textarea {
+  margin-top: 6px;
+}
+.Input_container .Input_wrapper .form-control[disabled] {
+  background: none;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.Input_container .Input_limit-exceeded {
+  align-self: center;
+  margin-left: 16px;
+  color: var(--error-text);
+  font-size: 14px;
+  line-height: 20px;
+}
+.Input_container .Input-border-error {
+  border-color: var(--error-text);
+}
+.Input_container .Input___error,
+.Input_container .Input___customMessage,
+.Input_container .Input___info {
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: left;
+}
+.Input_container .Input___error i,
+.Input_container .Input___customMessage i,
+.Input_container .Input___info i {
+  height: 14px;
+  align-self: baseline;
+  margin-right: 7px;
+  font-size: 14px;
+}
+.Input_container .Input___error i::before,
+.Input_container .Input___customMessage i::before,
+.Input_container .Input___info i::before {
+  margin: 0;
+}
+.Input_container .Input___error {
+  display: flex;
+}
+.Input_container .Input___warning {
+  display: flex;
+}
+.Input_container .Input___success {
+  display: flex;
+}
+.Input_container .Input___info {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.Input_container .Input___info > span.valid {
+  margin-left: 7px;
+}
+.Input_container .Input_fieldset {
+  position: relative;
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 1px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  color: rgba(var(--secondary-blue-rgb), 0.4);
+}
+.Input_container .Input_fieldset:hover {
+  border-color: rgba(var(--center-channel-color-rgb), 0.48);
+}
+.Input_container .Input_fieldset:focus-within {
+  border-color: var(--button-bg);
+  box-shadow: inset 0 0 0 1px var(--button-bg);
+  color: var(--button-bg);
+}
+.Input_container .Input_fieldset:focus-within .Input_legend {
+  color: var(--button-bg);
+}
+.Input_container .Input_fieldset___error {
+  border-color: var(--error-text);
+  color: var(--error-text);
+}
+.Input_container .Input_fieldset___error:focus-within {
+  border-color: var(--error-text);
+  box-shadow: inset 0 0 0 1px var(--error-text);
+  color: var(--error-text);
+}
+.Input_container .Input_fieldset___error:focus-within .Input_legend {
+  color: var(--error-text);
+}
+.Input_container .Input_fieldset___error:hover {
+  border-color: var(--error-text);
+}
+.Input_container .Input_fieldset___error .Input_legend {
+  color: var(--error-text);
+}
+.Input_container .Input_legend {
+  position: absolute;
+  z-index: 1;
+  top: -8px;
+  display: flex;
+  width: auto;
+  padding: 0 4px;
+  border: none;
+  margin-left: 12px;
+  background-color: var(--center-channel-bg);
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 10px;
+  font-weight: normal;
+  line-height: 14px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition-duration: 0.15s;
+  transition-property: opacity, transform;
+  transition-timing-function: ease-in-out;
+  white-space: nowrap;
+}
+.Input_container .Input_legend___focus {
+  padding: 0 4px;
+  opacity: 1;
+  transform: translateY(0);
+}
+.Input_container.disabled .Input_fieldset {
+  border-color: rgba(var(--center-channel-color-rgb), 0.16);
+  background-color: rgba(var(--center-channel-color-rgb), 0.04);
+}
+.Input_container .Input__clear {
+  display: flex;
+  color: rgba(var(--center-channel-color), 0.68);
+  cursor: pointer;
+}/*# sourceMappingURL=input.css.map */

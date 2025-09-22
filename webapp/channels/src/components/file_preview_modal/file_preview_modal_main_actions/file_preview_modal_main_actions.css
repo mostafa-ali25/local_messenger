@@ -1,0 +1,31 @@
+.file-preview-modal-main-actions__actions {
+  z-index: 999;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+}
+.file-preview-modal-main-actions__actions i {
+  font-size: 2.4rem;
+}
+.file-preview-modal-main-actions__action-item {
+  display: flex;
+  overflow: hidden;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: unset;
+  border-radius: 4px;
+  margin-left: 8px;
+  background: transparent;
+}
+.file-preview-modal-main-actions__action-item:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.file-preview-modal-main-actions__action-item.active {
+  background: rgba(255, 255, 255, 0.16);
+}
+.file-preview-modal-main-actions__action-item:first-child {
+  margin-left: unset;
+}/*# sourceMappingURL=file_preview_modal_main_actions.css.map */

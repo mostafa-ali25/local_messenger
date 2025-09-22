@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -81,7 +81,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
                     ExpiresAt: '1620335443650',
                     SkuShortName: 'Enterprise',
                     Name: 'LicenseName',
-                    Company: 'Mattermost Inc.',
+                    Company: 'Wassl Inc.',
                     Users: String(seatsPurchased),
                     Id: licenseId,
                 },
@@ -231,7 +231,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
         expect(screen.getByRole('link')).toHaveAttribute(
             'href',
             LicenseLinks.CONTACT_SALES +
-                '?utm_source=mattermost&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
+                '?utm_source=wassl&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
         );
         expect(trackEvent).toBeCalledTimes(2);
         expect(trackEvent).toBeCalledWith('insights', 'click_true_up_error', {
@@ -337,7 +337,7 @@ describe('components/invitation_modal/overage_users_banner_notice', () => {
         expect(screen.getByRole('link')).toHaveAttribute(
             'href',
             LicenseLinks.CONTACT_SALES +
-                '?utm_source=mattermost&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
+                '?utm_source=wassl&utm_medium=in-product&utm_content=overage_users_banner&uid=current_user&sid=&edition=team&server_version=',
         );
         expect(trackEvent).toBeCalledTimes(2);
         expect(trackEvent).toBeCalledWith('insights', 'click_true_up_error', {

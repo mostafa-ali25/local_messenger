@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 export const samplePlugin1 = {
@@ -7,7 +7,7 @@ export const samplePlugin1 = {
     description: 'Automatically rewrite text matching a regular expression into a Markdown link.',
     version: '1.1.0',
     settings_schema: {
-        header: 'Configure this plugin directly in the config.json file. Learn more [in our documentation](https://github.com/mattermost/mattermost-plugin-autolink/blob/master/README.md).\n\nTo report an issue, make a suggestion or a contribution, [check the plugin repository](https://github.com/mattermost/mattermost-plugin-autolink).',
+        header: 'Configure this plugin directly in the config.json file. Learn more [in our documentation](https://github.com/araabot/wassl-plugin-autolink/blob/master/README.md).\n\nTo report an issue, make a suggestion or a contribution, [check the plugin repository](https://github.com/araabot/wassl-plugin-autolink).',
         footer: '',
         settings: [
             {

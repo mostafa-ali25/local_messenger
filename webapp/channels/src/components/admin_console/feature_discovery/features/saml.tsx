@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const SAMLFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Professional}
             title={defineMessage({
                 id: 'admin.saml_feature_discovery.title',
-                defaultMessage: 'Integrate SAML 2.0 with Mattermost Professional',
+                defaultMessage: 'Integrate SAML 2.0 with Wassl Professional',
             })}
             copy={defineMessage({
                 id: 'admin.saml_feature_discovery.copy',
-                defaultMessage: 'When you connect Mattermost with your organization\'s single sign-on provider, users can access Mattermost without having to re-enter their credentials.',
+                defaultMessage: 'When you connect Wassl with your organization\'s single sign-on provider, users can access Wassl without having to re-enter their credentials.',
             })}
-            learnMoreURL='https://www.mattermost.com/docs-saml/?utm_medium=product&utm_source=product-feature-discovery&utm_content=saml'
+            learnMoreURL='https://www.arabot.io/docs-saml/?utm_medium=product&utm_source=product-feature-discovery&utm_content=saml'
             featureDiscoveryImage={
                 <GroupsSVG
                     width={276}

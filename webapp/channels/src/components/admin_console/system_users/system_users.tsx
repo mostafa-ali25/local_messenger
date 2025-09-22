@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {PaginationState, SortingState, VisibilityState, ColumnDef, CellContext, OnChangeFn} from '@tanstack/react-table';
@@ -518,7 +518,7 @@ function SystemUsers(props: Props) {
                                 <button
                                     type='button'
                                     className='btn btn-primary'
-                                    onClick={() => window.open('https://mattermost.com/pl/user-stats-learn-more', '_blank')}
+                                    onClick={() => window.open('https://arabot.io/pl/user-stats-learn-more', '_blank')}
                                 >
                                     <FormattedMessage
                                         id='admin.system_users.mysql_stats.learn_more'
@@ -560,10 +560,10 @@ function SystemUsers(props: Props) {
                         <SystemUsersDateRangeMenu
                             dateRange={props.tablePropertyDateRange}
                         />
-                        <SystemUsersExport
+                        {/* <SystemUsersExport
                             currentUserId={props.currentUser.id}
                             usersLenght={userReports.length}
-                        />
+                        /> */}
                     </div>
                     <AdminConsoleListTable<UserReport>
                         table={table}

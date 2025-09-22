@@ -1,0 +1,12 @@
+.new-replies-banner {
+  position: absolute;
+  bottom: 56px;
+  display: flex;
+  justify-content: center;
+}
+.new-replies-banner .toast {
+  width: 156px;
+}
+.new-replies-banner .toast .toast__jump ~ span {
+  margin-left: 24px;
+}/*# sourceMappingURL=new_replies_banner.css.map */

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -131,7 +131,7 @@ export default class Authorize extends React.PureComponent<Props, State> {
                         <div className='text'>
                             <FormattedMessage
                                 id='authorize.connectTitle'
-                                defaultMessage='Authorize <b>{appName}</b> to Connect to Your <b>Mattermost</b> User Account'
+                                defaultMessage='Authorize <b>{appName}</b> to Connect to Your <b>Wassl</b> User Account'
                                 values={{
                                     appName: app.name,
                                     b: (chunks: string) => <b>{chunks}</b>,

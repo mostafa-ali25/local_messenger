@@ -1,0 +1,16 @@
+.teamSpecificReviewerSection {
+  flex-direction: column;
+}
+.teamSpecificReviewerSection .teamSearchWrapper {
+  display: flex;
+  width: 100%;
+  margin-top: 16px;
+  gap: 8px;
+}
+.teamSpecificReviewerSection .teamSearchWrapper #teamSearchSelect {
+  flex: 1;
+}
+.teamSpecificReviewerSection .teamSearchWrapper .selectAllTeamsButton {
+  padding: 10px 20px;
+  text-decoration: none !important;
+}/*# sourceMappingURL=content_reviewers.css.map */

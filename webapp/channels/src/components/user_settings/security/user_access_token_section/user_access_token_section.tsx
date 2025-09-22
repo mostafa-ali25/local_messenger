@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -272,7 +272,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                     <p>
                         <FormattedMessage
                             id='user.settings.tokens.confirmDelete.description'
-                            defaultMessage={'Any integrations using this token will no longer be able to access the Mattermost API. You cannot undo this action.'}
+                            defaultMessage={'Any integrations using this token will no longer be able to access the Wassl API. You cannot undo this action.'}
                         />
                     </p>
                     <p>
@@ -474,7 +474,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                             ),
                             linkAPI: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://api.mattermost.com/#tag/authentication'
+                                    href='https://api.arabot.io/#tag/authentication'
                                     location='user_access_token_section'
                                 >
                                     {msg}
@@ -501,7 +501,7 @@ export default class UserAccessTokenSection extends React.PureComponent<Props, S
                             ),
                             linkAPI: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://api.mattermost.com/#tag/authentication'
+                                    href='https://api.arabot.io/#tag/authentication'
                                     location='user_access_token_section'
                                 >
                                     {msg}

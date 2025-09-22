@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useState} from 'react';
@@ -111,7 +111,7 @@ export default function IPFilteringAddOrEditModal({onExited, onSave, existingRan
                                 values={{
                                     link: (msg) => (
                                         <ExternalLink
-                                            href='https://mattermost.com/pl/cloud-ip-filtering'
+                                            href='https://arabot.io/pl/cloud-ip-filtering'
                                             location={'ip_filtering_add_edit_rule_modal'}
                                         >
                                             {msg}

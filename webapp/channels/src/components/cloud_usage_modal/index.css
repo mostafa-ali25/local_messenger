@@ -1,0 +1,21 @@
+.CloudUsageModal .GenericModal__body {
+  color: var(--center-channel-color);
+}
+.CloudUsageModal__description {
+  padding-bottom: 24px;
+  margin-bottom: 0;
+}
+.CloudUsageModal .modal-content {
+  background-color: var(--center-channel-bg);
+}
+.CloudUsageModal .modal-body {
+  color: var(--center-channel-color);
+}
+.CloudUsageModal .modal-body:not(:last-child) {
+  padding-bottom: 28px !important;
+  border-bottom: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+}
+
+.cloud-usage-backdrop {
+  z-index: 1050;
+}/*# sourceMappingURL=index.css.map */

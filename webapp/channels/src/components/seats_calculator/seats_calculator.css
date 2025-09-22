@@ -1,0 +1,36 @@
+.SeatsCalculator {
+  padding: 14px 0;
+  font-size: 14px;
+}
+.SeatsCalculator .Input___customMessage.Input___error {
+  line-height: 14px;
+}
+.SeatsCalculator__seats-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  font-weight: 400;
+}
+.SeatsCalculator__seats-item .Input_fieldset {
+  max-width: 110px;
+}
+.SeatsCalculator__seats-item--input {
+  padding-bottom: 20px;
+}
+.SeatsCalculator__seats-label {
+  position: relative;
+}
+.SeatsCalculator__seats-tooltip {
+  position: absolute;
+  top: 11px;
+  left: 118px;
+}
+.SeatsCalculator__total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  font-weight: 600;
+}/*# sourceMappingURL=seats_calculator.css.map */

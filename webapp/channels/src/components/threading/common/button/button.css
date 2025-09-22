@@ -1,0 +1,112 @@
+.Button {
+  position: relative;
+  padding: 4px 10px;
+  border-radius: 4px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-family: Open Sans;
+  font-style: normal;
+  font-weight: 600;
+}
+.Button.ReplyButton {
+  overflow: visible;
+  height: 24px;
+  padding-left: 8px;
+}
+.Button.FollowButton {
+  overflow: visible;
+  height: 24px;
+}
+.Button.allowTextOverflow {
+  min-width: 4rem;
+}
+.Button.allowTextOverflow .Button_label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.Button:hover {
+  text-decoration: none;
+}
+.Button:disabled {
+  opacity: 32%;
+}
+.Button.Button___transparent {
+  border: none;
+  background: transparent;
+}
+.Button.Button___transparent:hover:not(:disabled) {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+}
+.Button.Button___transparent:active:not(:disabled), .Button.Button___transparent.is-active:not(:disabled) {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.Button.Button___transparent.is-active:active:not(:disabled), .Button.Button___transparent.is-active:hover:not(:disabled) {
+  background: rgba(var(--button-bg-rgb), 0.16);
+}
+.Button.Button___transparent.is-active:hover:active:not(:disabled) {
+  background: rgba(var(--button-bg-rgb), 0.24);
+}
+.Button.Button___transparent:hover:not(:disabled) {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.Button.Button___transparent:active:not(:disabled), .Button.Button___transparent.is-active:not(:disabled) {
+  color: rgba(var(--button-bg-rgb), 1);
+}
+.Button.Button___large {
+  font-size: 14px;
+}
+.Button.Button___large.Button___icon {
+  width: 32px;
+  height: 32px;
+  padding: 7px 0;
+  font-size: 18px;
+  line-height: 18px;
+}
+.Button .Button_label {
+  display: inline-block;
+  max-width: 100%;
+}
+.Button .Button_label.margin_top {
+  margin-top: 4px;
+}
+.Button .Button_prepended {
+  margin-right: 0.4em;
+}
+.Button .Button_appended {
+  margin-left: 0.4em;
+}
+.Button .dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(var(--sidebar-text-active-border-rgb), 1);
+}
+
+.separated + .separated {
+  margin-left: var(--button-separator-gap, 0);
+}
+
+.separated:not(.Button) + .separated:not(.Button),
+.separated:not(.Button) + .separated:not(:hover):not(.is-active),
+.separated:not(:hover):not(.is-active) + .separated:not(.Button),
+.separated:not(:hover):not(.is-active) + .separated:not(:hover):not(.is-active) {
+  position: relative;
+}
+.separated:not(.Button) + .separated:not(.Button)::before,
+.separated:not(.Button) + .separated:not(:hover):not(.is-active)::before,
+.separated:not(:hover):not(.is-active) + .separated:not(.Button)::before,
+.separated:not(:hover):not(.is-active) + .separated:not(:hover):not(.is-active)::before {
+  position: absolute;
+  top: 50%;
+  left: calc(-0.5px - var(--button-separator-gap, 0px) / 2);
+  display: inline-block;
+  width: 1px;
+  height: var(--button-separator-height, 100%);
+  background: rgba(var(--center-channel-color-rgb), 0.16);
+  content: "";
+  pointer-events: none;
+  transform: translateY(-50%);
+}/*# sourceMappingURL=button.css.map */

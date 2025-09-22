@@ -1,0 +1,34 @@
+.job-table__data-retention .job-table__table {
+  border: none;
+}
+.job-table__data-retention .table > thead > tr > th,
+.job-table__data-retention .table > tbody > tr > th,
+.job-table__data-retention .table > tfoot > tr > th,
+.job-table__data-retention .table > thead > tr > td,
+.job-table__data-retention .table > tbody > tr > td,
+.job-table__data-retention .table > tfoot > tr > td {
+  border-top: none;
+}
+.job-table__data-retention .table > thead > tr > th {
+  border-bottom: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.16);
+}
+.job-table__data-retention .help-text {
+  padding: 10px 16px;
+  background: rgba(var(--sys-center-channel-color-rgb), 0.04);
+  color: var(--sys-center-channel-color);
+}
+.job-table__data-retention .cancel-button-field {
+  width: 30px;
+}
+
+.JobTable .clickable {
+  cursor: pointer;
+}
+.JobTable .clickable:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.JobTable .DataGrid_footer {
+  padding: 8px;
+  border-top: solid 1px rgba(0, 0, 0, 0.1);
+  text-align: right;
+}/*# sourceMappingURL=table.css.map */

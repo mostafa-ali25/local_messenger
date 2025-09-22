@@ -1,0 +1,60 @@
+.global_policy {
+  width: 100%;
+}
+@media screen and (min-width: 960px) {
+  .global_policy {
+    width: 50%;
+  }
+}
+.global_policy .Input.form-control {
+  padding: 6px 12px;
+}
+.global_policy i.icon.icon-infinity.option-icon {
+  vertical-align: middle;
+}
+.global_policy .Input {
+  color: var(--sys-center-channel-color);
+}
+.global_policy .Input_wrapper,
+.global_policy .Input___info {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.global_policy .Input::-moz-placeholder {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.global_policy .Input::placeholder {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.global_policy .Input_fieldset {
+  border: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.16);
+}
+.global_policy .Input_fieldset:hover {
+  border-color: rgba(var(--sys-center-channel-color-rgb), 0.48);
+}
+.global_policy .Input_fieldset:focus-within {
+  border-color: var(--sys-button-bg);
+  box-shadow: inset 0 0 0 1px var(--sys-button-bg);
+  color: var(--sys-button-bg);
+}
+.global_policy .Input_fieldset:focus-within .Input_legend {
+  color: var(--sys-button-bg);
+}
+.global_policy .Input_legend {
+  background-color: var(--sys-center-channel-bg);
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.global_policy .alert.alert-warning {
+  margin-top: 10px;
+}
+
+.CustomPolicy__error {
+  display: flex;
+  align-items: center;
+  color: var(--sys-error-text);
+  font-size: 12px;
+  line-height: 16px;
+}
+.CustomPolicy__error i {
+  margin-right: 4px;
+  font-size: 14.4px;
+}/*# sourceMappingURL=global_policy_form.css.map */

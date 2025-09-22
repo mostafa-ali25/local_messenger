@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import EmojiMap from 'utils/emoji_map';
@@ -148,7 +148,7 @@ describe('TextFormatting.Hashtags with default setting', () => {
         );
 
         expect(TextFormatting.formatText('#:mattermost:', {}, emojiMap).trim()).toBe(
-            '<p>#<span data-emoticon="mattermost">:mattermost:</span></p>',
+            '<p>#<span data-emoticon="Wassl">:mattermost:</span></p>',
         );
 
         expect(TextFormatting.formatText('#test@example.com', {}, emojiMap).trim()).toBe(

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -1241,7 +1241,7 @@ export class SchemaAdminSettings extends React.PureComponent<Props, State> {
                     // nothing to validate, and validation would fail anyways and prevent saving
                     // In practice, this only happens in custom cloud setup environments like RFQA
                     // where it sets things in the config file directly instead of in the environment
-                    // (like cloud Mattermost does)
+                    // (like cloud Wassl does)
                     if (hidden) {
                         continue;
                     }

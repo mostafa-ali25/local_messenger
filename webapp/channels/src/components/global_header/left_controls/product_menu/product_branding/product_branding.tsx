@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -15,7 +15,7 @@ const ProductBrandingContainer = styled.span`
 `;
 
 // Every style here except for 'margin-left' and 'font-family'is from the deprecated 'Heading' element.
-// https://github.com/mattermost/compass-components/blob/362e96a4eb3489efc8c1852652859ef14a51eb64/src/components/heading/Heading.mixins.ts#L9-L74
+// https://github.com/araabot/compass-components/blob/362e96a4eb3489efc8c1852652859ef14a51eb64/src/components/heading/Heading.mixins.ts#L9-L74
 const ProductBrandingHeading = styled.span`
     font-family: 'Metropolis';
     font-size: 16px;

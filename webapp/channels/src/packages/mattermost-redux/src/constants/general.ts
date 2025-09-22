@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 export default {
@@ -8,7 +8,7 @@ export default {
     PAGE_SIZE_MAXIMUM: 200,
     LOGS_PAGE_SIZE_DEFAULT: 10000,
     AUDITS_CHUNK_SIZE: 100,
-    PROFILE_CHUNK_SIZE: 100, // WARN: Do not change this without changing the cache key on server side as well. See https://github.com/mattermost/mattermost/pull/26391.
+    PROFILE_CHUNK_SIZE: 100, // WARN: Do not change this without changing the cache key on server side as well. See https://github.com/araabot/wassl/pull/26391.
     CHANNELS_CHUNK_SIZE: 50,
     TEAMS_CHUNK_SIZE: 50,
     JOBS_CHUNK_SIZE: 50,

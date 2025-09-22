@@ -1,0 +1,149 @@
+.ldap-wizard-wrapper {
+  background-color: rgba(var(--center-channel-color-rgb), 0.04);
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper {
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper .config-section {
+  border-color: rgba(var(--center-channel-color-rgb), 0.12);
+  border-radius: 8px;
+  margin-top: 32px;
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper .config-section .section-body {
+  padding: 32px 48px 48px;
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper .config-section .section-body .section-header {
+  padding: 48px 0 0;
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper .config-section .custom-section-body {
+  padding: 32px 0 0;
+}
+.ldap-wizard-wrapper .ldap-wizard-content-wrapper .config-section:first-child {
+  margin-top: 0;
+}
+.ldap-wizard-wrapper .admin-console__content {
+  padding-top: 20px;
+}
+.ldap-wizard-wrapper .ldap-wizard-sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 52px;
+  gap: 8px;
+}
+.ldap-wizard-wrapper .ldap-wizard-sidebar .ldap-wizard-sidebar-header {
+  display: flex;
+  padding: 0 0 8px 6px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.ldap-wizard-wrapper .ldap-wizard-sidebar .ldap-wizard-sidebar-item {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-weight: 600;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+.ldap-wizard-wrapper .ldap-wizard-sidebar .ldap-wizard-sidebar-item:hover:not(.ldap-wizard-sidebar-item--active) {
+  background-color: rgba(var(--center-channel-color-rgb), 0.04);
+}
+.ldap-wizard-wrapper .ldap-wizard-sidebar .ldap-wizard-sidebar-item--active {
+  background-color: rgba(var(--button-bg-rgb), 0.04);
+  color: var(--button-bg);
+}
+.ldap-wizard-wrapper .section-header {
+  display: flex;
+  flex-direction: column;
+  padding: 48px 48px 0;
+  border-bottom: 0;
+  gap: 10px;
+}
+.ldap-wizard-wrapper .section-header .section-title {
+  font-family: Metropolis;
+  font-size: 22px;
+  line-height: 28px;
+}
+.ldap-wizard-wrapper .section-header .section-subtitle {
+  color: rgba(var(--center-channel-color-rgb), 0.72);
+  font-family: Metropolis;
+  font-size: 16px;
+  line-height: 24px;
+}
+.ldap-wizard-wrapper .ldap-expandable-section {
+  margin: 20px 0;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-section-toggle {
+  padding: 4px 0;
+  border: none;
+  background: none;
+  color: var(--button-bg);
+  font-weight: 600;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-section-toggle:hover {
+  text-decoration: underline;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-arrow {
+  color: var(--button-bg);
+  transition: transform 0.2s ease;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-arrow.open {
+  transform: rotate(90deg);
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-section-content {
+  overflow: hidden;
+  max-height: 0;
+  padding-left: 0;
+  margin-top: 0;
+  opacity: 0;
+  transition: max-height 0.3s ease-out, opacity 0.2s ease-out, margin-top 0.3s ease-out;
+}
+.ldap-wizard-wrapper .ldap-expandable-section .ldap-expandable-section-content.expanded {
+  max-height: 800px;
+  margin-top: 20px;
+  opacity: 1;
+}
+.ldap-wizard-wrapper .ldap-help-text-more-info {
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--button-bg);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.tooltipContainer.ldap-help-text-hover-tooltip {
+  max-width: 400px;
+  text-align: left;
+  white-space: pre-line;
+}
+
+.ldap-text-setting {
+  position: relative;
+}
+.ldap-text-setting .filter-icon {
+  position: absolute;
+  top: 10px;
+  right: 36px;
+  cursor: pointer;
+  font-size: 16px;
+  pointer-events: all;
+}
+.ldap-text-setting .filter-iconsuccess {
+  color: rgba(var(--semantic-color-success), 1);
+}
+.ldap-text-setting .filter-iconwarning {
+  color: rgba(var(--semantic-color-warning), 1);
+}
+.ldap-text-setting .filter-iconerror {
+  color: rgba(var(--semantic-color-danger), 1);
+}/*# sourceMappingURL=ldap_wizard.css.map */

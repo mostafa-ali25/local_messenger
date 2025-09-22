@@ -1,0 +1,13 @@
+#SidebarContainer .SidebarChannel .SidebarLink .channel-pencil-icon {
+  position: relative;
+  display: flex;
+  width: 28px;
+  min-width: 0;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+  line-height: 18px;
+}/*# sourceMappingURL=channel_pencil_icon.css.map */

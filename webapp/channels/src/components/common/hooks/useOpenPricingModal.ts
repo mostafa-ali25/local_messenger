@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useCallback} from 'react';
@@ -25,7 +25,7 @@ export type UseOpenPricingModalReturn = {
 export default function useOpenPricingModal(): UseOpenPricingModalReturn {
     const isCloud = useSelector(isCurrentLicenseCloud);
     const cwsAvailability = useCWSAvailabilityCheck();
-    const [externalLink] = useExternalLink('https://mattermost.com/pricing');
+    const [externalLink] = useExternalLink('https://arabot.io/pricing');
 
     const isAirGapped = cwsAvailability === CSWAvailabilityCheckTypes.Unavailable;
     const canAccessExternalPricing = cwsAvailability === CSWAvailabilityCheckTypes.Available ||

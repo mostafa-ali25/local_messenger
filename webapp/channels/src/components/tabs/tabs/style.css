@@ -1,0 +1,39 @@
+.tabs {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  margin: 0;
+}
+.tabs .nav-tabs {
+  border-bottom: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+  margin: 0;
+  padding-inline: 12px;
+}
+.tabs .nav-tabs li {
+  margin-right: 0;
+}
+.tabs .nav-tabs li a {
+  padding: 13px 10px;
+  border: none;
+  background: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  transition: all 0.15s ease;
+}
+.tabs .nav-tabs li a:hover, .tabs .nav-tabs li a:active, .tabs .nav-tabs li a:focus, .tabs .nav-tabs li a:focus-within {
+  border: none;
+  border-radius: none;
+  background: transparent;
+  color: var(--center-channel-color);
+}
+.tabs .nav-tabs li.active {
+  border-bottom: 2px solid var(--button-bg);
+}
+.tabs .nav-tabs li.active a {
+  color: var(--button-bg);
+}
+.tabs .nav-tabs li:not(:first-child) {
+  margin-left: 8px;
+}/*# sourceMappingURL=style.css.map */

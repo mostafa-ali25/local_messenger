@@ -1,0 +1,55 @@
+.PolicyConfirmationModal .modal-body .enforce-toggle {
+  margin-top: 20px;
+}
+.PolicyConfirmationModal .modal-body .enforce-toggle .enforce-checkbox-label {
+  display: flex;
+  align-items: center;
+  color: #3d3c40;
+  cursor: pointer;
+}
+.PolicyConfirmationModal .modal-body .enforce-toggle .enforce-checkbox-label input[type=checkbox] {
+  margin-right: 8px;
+  cursor: pointer;
+}
+.PolicyConfirmationModal .modal-body .confirmation {
+  margin-top: 20px;
+  color: #3d3c40;
+  font-weight: 600;
+}
+.PolicyConfirmationModal .modal-footer .btn-cancel {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  margin-right: 10px;
+  background: #f2f4f8;
+  color: #3d3c40;
+  font-size: 14px;
+  font-weight: 600;
+}
+.PolicyConfirmationModal .modal-footer .btn-cancel:hover {
+  background: #e8eaed;
+}
+.PolicyConfirmationModal .modal-footer .btn-apply {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #C74A4A;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+.PolicyConfirmationModal .modal-footer .btn-apply:hover {
+  background: #b73535;
+}
+.PolicyConfirmationModal .modal-footer .btn-save {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #166de0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+.PolicyConfirmationModal .modal-footer .btn-save:hover {
+  background: #0f5fc0;
+}/*# sourceMappingURL=confirmation_modal.css.map */

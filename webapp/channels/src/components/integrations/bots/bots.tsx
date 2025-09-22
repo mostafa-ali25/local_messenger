@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -247,11 +247,11 @@ export default class Bots extends React.PureComponent<Props, State> {
                     <>
                         <FormattedMessage
                             id='bots.manage.help1'
-                            defaultMessage='Use {botAccounts} to integrate with Mattermost through plugins or the API. Bot accounts are available to everyone on your server. '
+                            defaultMessage='Use {botAccounts} to integrate with Wassl through plugins or the API. Bot accounts are available to everyone on your server. '
                             values={{
                                 botAccounts: (
                                     <ExternalLink
-                                        href='https://mattermost.com/pl/default-bot-accounts'
+                                        href='https://arabot.io/pl/default-bot-accounts'
                                         location='bots'
                                     >
                                         <FormattedMessage

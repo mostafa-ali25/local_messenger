@@ -1,0 +1,110 @@
+.modal .ChannelNotificationModal {
+  width: 100%;
+  max-width: 600px;
+  margin-top: 5vh !important;
+  overflow-y: hidden;
+}
+.modal .ChannelNotificationModal .modal-content {
+  flex-direction: column;
+  border: var(--border-default);
+  border-radius: var(--radius-l);
+  box-shadow: var(--elevation-6);
+  overflow-y: hidden;
+}
+.modal .ChannelNotificationModal .modal-content .GenericModal__wrapper {
+  display: flex;
+  overflow: hidden;
+  max-height: calc(100vh - 160px);
+  flex-direction: column;
+  border: var(--border-default);
+  border-radius: var(--radius-l);
+  box-shadow: var(--elevation-6);
+}
+.modal .ChannelNotificationModal .modal-content .GenericModal__wrapper .modal-header {
+  padding: 0 !important;
+}
+.modal .ChannelNotificationModal .modal-content .GenericModal__wrapper .modal-body {
+  display: flex;
+  width: 100%;
+  max-width: 1024px;
+  min-height: 150px;
+  flex-direction: column;
+  gap: 24px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+.modal .ChannelNotificationModal .modal-content .GenericModal__wrapper .modal-body main {
+  display: flex;
+  width: 100%;
+  max-width: 1024px;
+  min-height: 150px;
+  flex-direction: column;
+  padding: 28px 32px;
+  gap: 24px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+.modal .ChannelNotificationModal .modal-content .GenericModal__wrapper .modal-footer {
+  display: flex;
+  width: 100%;
+  max-width: 1024px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.modal .ChannelNotificationModal__ctr {
+  display: flex;
+  place-items: center;
+}
+.modal .ChannelNotificationModal__reset-btn {
+  display: flex;
+  align-items: center;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--button-bg);
+  font-size: 12px;
+  font-weight: 600;
+  gap: 4px;
+}
+.modal .ChannelNotificationModal__reset-btn i {
+  font-size: 16px;
+}
+.modal .ChannelNotificationModal__reset-btn:hover, .modal .ChannelNotificationModal__reset-btn:active {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.modal .ChannelNotificationModal__server-error {
+  flex-grow: 1;
+  color: var(--error-text);
+}
+.modal .ChannelNotificationModal__divider {
+  border-bottom: var(--border-light);
+}
+@media screen and (max-width: 768px) {
+  .modal .ChannelNotificationModal {
+    max-width: 100%;
+    margin: 0;
+  }
+  .modal .ChannelNotificationModal .modal-content {
+    display: flex;
+    max-height: 100vh;
+    flex-direction: column;
+    border-radius: unset;
+  }
+}
+@media screen and (max-height: 900px) and (min-width: 768px) {
+  .modal .ChannelNotificationModal .modal-content {
+    max-height: calc(100vh - 160px);
+  }
+}
+@media screen and (max-height: 600px) and (min-width: 768px) {
+  .modal .ChannelNotificationModal .modal-content, .modal .ChannelNotificationModal .GenericModal__wrapper {
+    max-height: 85vh !important;
+  }
+}
+@media screen and (max-width: 640px) {
+  .modal .ChannelNotificationModal .GenericModal__wrapper {
+    max-height: unset !important;
+  }
+}/*# sourceMappingURL=channel_notifications_modal.css.map */

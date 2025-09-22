@@ -1,0 +1,31 @@
+.mm-modal-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 8px;
+}
+.mm-modal-sidebar li {
+  list-style: none;
+}
+.mm-modal-sidebar__item {
+  display: flex;
+  width: 184px;
+  height: 32px;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 12px;
+  border: none;
+  border-radius: var(--radius-s);
+  background: none;
+  color: rgba(var(--center-channel-color-rgb), 0.56);
+  gap: 8px;
+}
+.mm-modal-sidebar__item:hover {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.mm-modal-sidebar__item--active {
+  background: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}/*# sourceMappingURL=modal_sidebar.css.map */

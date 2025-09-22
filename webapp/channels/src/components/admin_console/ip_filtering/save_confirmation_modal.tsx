@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -53,7 +53,7 @@ export default function SaveConfirmationModal({onExited, onConfirm, title, subti
                                         customerportal: (msg) => (
                                             <ExternalLink
                                                 location='save_confirmation_modal'
-                                                href='https://customers.mattermost.com/console/ip_filtering'
+                                                href='https://customers.arabot.io/console/ip_filtering'
                                             >
                                                 {msg}
                                             </ExternalLink>),

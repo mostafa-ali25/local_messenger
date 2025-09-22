@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -13,7 +13,7 @@ describe('components/PushSettings', () => {
     test('should match snapshot, licensed', () => {
         const config = {
             EmailSettings: {
-                PushNotificationServer: 'https://push.mattermost.com',
+                PushNotificationServer: 'https://push.arabot.io',
                 PushNotificationServerType: 'mhpns',
                 SendPushNotifications: true,
             },
@@ -41,7 +41,7 @@ describe('components/PushSettings', () => {
     test('should match snapshot, unlicensed', () => {
         const config = {
             EmailSettings: {
-                PushNotificationServer: 'https://push.mattermost.com',
+                PushNotificationServer: 'https://push.arabot.io',
                 PushNotificationServerType: 'mhpns',
                 SendPushNotifications: true,
             },

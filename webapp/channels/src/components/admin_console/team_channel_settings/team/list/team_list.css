@@ -1,0 +1,33 @@
+.TeamsList .DataGrid .DataGrid_row {
+  cursor: pointer;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn {
+  display: flex;
+  height: 80px;
+  align-items: center;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn .TeamList_nameText {
+  overflow: hidden;
+  padding-right: 40px;
+  opacity: 0.8;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn .TeamList_nameText .archived-label {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn .TeamList__lowerOpacity {
+  opacity: 0.8;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn .TeamList_descriptionText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_nameColumn .TeamIcon {
+  margin-right: 12px;
+  background: rgba(0, 0, 0, 0.12);
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_managementText {
+  opacity: 0.75;
+}
+.TeamsList .DataGrid .DataGrid_cell .TeamList_editText {
+  padding-right: 20px;
+}/*# sourceMappingURL=team_list.css.map */

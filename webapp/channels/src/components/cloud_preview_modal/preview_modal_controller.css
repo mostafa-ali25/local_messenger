@@ -1,0 +1,46 @@
+.preview-modal-controller.modal-dialog {
+  width: 640px;
+  height: 614px;
+}
+.preview-modal-controller.modal-dialog.GenericModal {
+  margin-top: calc(50vh - 307px);
+}
+.preview-modal-controller__footer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+.preview-modal-controller__pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.preview-modal-controller__pagination-dots {
+  display: flex;
+  gap: 8px;
+}
+.preview-modal-controller__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(var(--center-channel-color-rgb), 0.16);
+  transition: background 0.2s ease;
+}
+.preview-modal-controller__dot--active {
+  background: var(--button-bg);
+}
+.preview-modal-controller__page-counter {
+  color: rgb(var(--center-channel-color-rgb));
+  font-size: 12px;
+  font-weight: 400;
+}
+.preview-modal-controller__navigation-buttons {
+  display: flex;
+}
+.preview-modal-controller .modal-content .modal-header {
+  min-height: 0;
+}
+.preview-modal-controller .modal-body .GenericModal__body.padding {
+  padding: 8px 48px !important;
+}/*# sourceMappingURL=preview_modal_controller.css.map */

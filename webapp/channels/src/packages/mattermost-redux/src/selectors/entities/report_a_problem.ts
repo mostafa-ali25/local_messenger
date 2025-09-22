@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {GlobalState} from '@mattermost/types/store';
@@ -25,9 +25,9 @@ export function getReportAProblemLink(state: GlobalState): string {
     case 'default': {
         const isLicensed = getLicense(state).IsLicensed === 'true';
         if (isLicensed) {
-            return 'https://mattermost.com/pl/report_a_problem_licensed';
+            return 'https://arabot.io/pl/report_a_problem_licensed';
         }
-        return 'https://mattermost.com/pl/report_a_problem_unlicensed';
+        return 'https://arabot.io/pl/report_a_problem_unlicensed';
     }
     }
     return '';
@@ -45,7 +45,7 @@ export const getSystemInfoMailtoLink = createSelector(
         const {browser, browserVersion} = getBrowserInfo();
         const platformName = getPlatformInfo();
 
-        const subject = `Problem with ${siteName || 'Mattermost'} app`;
+        const subject = `Problem with ${siteName || 'Wassl'} app`;
         const body = `
 System Information:
 - User ID: ${currentUserId}

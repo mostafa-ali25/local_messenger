@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -15,7 +15,7 @@ jest.mock('actions/telemetry_actions', () => ({
 }));
 
 describe('components/preparing-workspace/invite_members_link', () => {
-    const inviteURL = 'https://invite-url.mattermost.com';
+    const inviteURL = 'https://invite-url.arabot.io';
 
     it('should match snapshot', () => {
         const component = withIntl(<InviteMembersLink inviteURL={inviteURL}/>);

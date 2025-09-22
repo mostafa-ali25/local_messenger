@@ -1,0 +1,11 @@
+.UserMultiSelector {
+  width: 100%;
+}
+.UserMultiSelector__menu-list {
+  display: flex;
+  flex-direction: column;
+}
+.UserMultiSelector__value-container {
+  display: flex;
+  gap: 8px;
+}/*# sourceMappingURL=user_multiselect.css.map */

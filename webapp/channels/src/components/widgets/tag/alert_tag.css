@@ -1,0 +1,55 @@
+.AlertTag {
+  display: inline-flex;
+  overflow: hidden;
+  max-width: 100%;
+  align-items: center;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.AlertTag:is(button) {
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  outline: inherit;
+}
+.AlertTag--clickable {
+  cursor: pointer;
+}
+.AlertTag--clickable:hover {
+  opacity: 0.8;
+}
+.AlertTag--default {
+  background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  color: var(--center-channel-color);
+}
+.AlertTag--primary {
+  background-color: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}
+.AlertTag--secondary {
+  background-color: rgba(var(--button-color-rgb), 0.08);
+  color: var(--button-color);
+}
+.AlertTag--info {
+  background-color: rgba(var(--info-color-rgb), 0.08);
+  color: var(--info-color);
+}
+.AlertTag--small {
+  height: 16px;
+  padding: 0 6px;
+  font-size: 10px;
+}
+.AlertTag--medium {
+  height: 20px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+.AlertTag--large {
+  height: 24px;
+  padding: 4px 12px;
+  font-size: 14px;
+}/*# sourceMappingURL=alert_tag.css.map */

@@ -1,0 +1,10 @@
+.post--editing__wrapper {
+  position: relative;
+}
+.post--editing__wrapper textarea, .post--editing__wrapper #edit_textbox_placeholder {
+  padding: 13px 16px 12px 16px;
+  padding-right: 50px;
+}
+.post--editing__wrapper .edit-post-footer.has-error {
+  color: rgb(var(--dnd-indicator-rgb));
+}/*# sourceMappingURL=style.css.map */

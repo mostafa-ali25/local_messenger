@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {useMemo} from 'react';
@@ -28,7 +28,7 @@ export function useExternalLink(href: string, location: string = '', overwriteQu
     const isCloud = useSelector((state: GlobalState) => getLicense(state)?.Cloud === 'true');
 
     return useMemo(() => {
-        if (!href?.includes('mattermost.com') || href?.startsWith('mailto:')) {
+        if (!href?.includes('arabot.io') || href?.startsWith('mailto:')) {
             return [href, {}];
         }
 

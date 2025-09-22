@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -171,7 +171,7 @@ function StartTrialFormModal(props: Props): JSX.Element | null {
                 subtitle = (
                     <FormattedMessage
                         id='admin.license.trial-request.embargoed'
-                        defaultMessage='We were unable to process the request due to limitations for embargoed countries. <link>Learn more in our documentation</link>, or reach out to legal@mattermost.com for questions around export limitations.'
+                        defaultMessage='We were unable to process the request due to limitations for embargoed countries. <link>Learn more in our documentation</link>, or reach out to legal@arabot.io for questions around export limitations.'
                         values={{
                             link: (text: string) => (
                                 <ExternalLink
@@ -337,11 +337,11 @@ function StartTrialFormModal(props: Props): JSX.Element | null {
                 <div className='disclaimer'>
                     <FormattedMessage
                         id='start_trial_form.disclaimer'
-                        defaultMessage='By selecting Start trial, I agree to the <agreement>Mattermost Software Evaluation Agreement</agreement>, <privacypolicy>Privacy Policy</privacypolicy>, and receiving product emails.'
+                        defaultMessage='By selecting Start trial, I agree to the <agreement>Wassl Software Evaluation Agreement</agreement>, <privacypolicy>Privacy Policy</privacypolicy>, and receiving product emails.'
                         values={{
                             agreement: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://mattermost.com/software-evaluation-agreement/'
+                                    href='https://arabot.io/software-evaluation-agreement/'
                                     location='start_trial_form_modal'
                                 >
                                     {msg}

@@ -1,0 +1,30 @@
+.post--editing__wrapper {
+  position: relative;
+}
+.post--editing__wrapper textarea, .post--editing__wrapper #edit_textbox_placeholder {
+  padding: 13px 16px 12px 16px;
+  padding-right: 50px;
+}
+.post--editing__wrapper .edit-post-footer.has-error {
+  color: rgb(var(--dnd-indicator-rgb));
+}
+
+.post-edit__container {
+  padding-top: 8px;
+  background: transparent;
+}
+.post-edit__container .AdvancedTextEditor {
+  padding: 0;
+}
+.post-edit__container [data-testid=formattingBarContainer] {
+  background-color: var(--center-channel-bg);
+}
+.post-edit__container .custom-textarea {
+  padding: 13px 0 12px 16px;
+}
+.post-edit__container .AdvancedTextEditor__body .AutoHeight {
+  background-color: var(--center-channel-bg);
+}
+.post-edit__container .AdvancedTextEditor__footer {
+  padding-inline: 0;
+}/*# sourceMappingURL=edit_post.css.map */

@@ -1,0 +1,59 @@
+.delete-workspace-result_modal .IconMessage {
+  transform: translateY(50%);
+}
+
+.ResultModal__small .modal-header .close {
+  top: 26px;
+  right: 26px;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  color: rgba(var(--center-channel-color-rgb), 0.75) !important;
+  font-family: "Open Sans", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+.ResultModal__small .modal-header .close:hover, .ResultModal__small .modal-header .close:active, .ResultModal__small .modal-header .close:focus, .ResultModal__small .modal-header .close:active:focus {
+  background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  color: rgba(var(--center-channel-color-rgb), 0.8);
+  opacity: 1;
+}
+.ResultModal__small .modal-dialog {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 600px;
+  height: 360px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+  border-radius: 8px;
+  margin: auto;
+  transform: translate(-50%, -50%) !important;
+}
+.ResultModal__small .modal-dialog .modal-header {
+  border: none;
+  background: var(--center-channel-bg) !important;
+}
+.ResultModal__small .modal-dialog .modal-content {
+  height: 100%;
+  border-radius: 8px;
+}
+.ResultModal__small .modal-dialog .modal-content .IconMessage__svg-wrapper {
+  margin-left: 0;
+}
+.ResultModal__small .modal-dialog .modal-content .IconMessage-h3 {
+  margin-top: 0;
+}
+.ResultModal__small .modal-dialog .modal-content .IconMessage-sub {
+  max-width: 504px;
+  margin-top: 0;
+}
+.ResultModal__small .modal-dialog .modal-content .IconMessage-buttons {
+  justify-content: right;
+  padding-right: 24px;
+  margin-top: 32px;
+}
+.ResultModal__small .modal-dialog .modal-content .IconMessage-buttons .btn {
+  font-family: "Open sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}/*# sourceMappingURL=result_modal.css.map */

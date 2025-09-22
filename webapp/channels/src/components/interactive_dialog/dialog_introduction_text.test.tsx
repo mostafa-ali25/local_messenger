@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -14,7 +14,7 @@ describe('components/DialogIntroductionText', () => {
     test('should render message with supported values', () => {
         const descriptor = {
             id: 'testsupported',
-            value: '**bold** *italic* [link](https://mattermost.com/) <br/> [link target blank](!https://mattermost.com/)',
+            value: '**bold** *italic* [link](https://arabot.io/) <br/> [link target blank](!https://arabot.io/)',
             emojiMap,
         };
         const wrapper = mount(<DialogIntroductionText {...descriptor}/>);

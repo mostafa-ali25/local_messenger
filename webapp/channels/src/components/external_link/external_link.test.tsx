@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {mount} from 'enzyme';
@@ -35,7 +35,7 @@ describe('components/external_link', () => {
             <Provider store={store}>
                 <ExternalLink
                     location='test'
-                    href='https://mattermost.com'
+                    href='https://arabot.io'
 
                 >{'Click Me'}</ExternalLink>
             </Provider>,
@@ -60,7 +60,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com'
+                href='https://arabot.io'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -94,7 +94,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com'
+                href='https://arabot.io'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -123,7 +123,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com?test=true'
+                href='https://arabot.io?test=true'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -132,11 +132,11 @@ describe('components/external_link', () => {
 
         expect(screen.queryByText('Click Me')).toHaveAttribute(
             'href',
-            'https://mattermost.com/?utm_source=mattermost&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=&test=true',
+            'https://arabot.io/?utm_source=wassl&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=&test=true',
         );
     });
 
-    it("should not attach parameters if href isn't *.mattermost.com enabled", () => {
+    it("should not attach parameters if href isn't *.arabot.io enabled", () => {
         const state = {
             ...initialState,
             entities: {
@@ -216,7 +216,7 @@ describe('components/external_link', () => {
         renderWithContext(
             <ExternalLink
                 location='test'
-                href='https://mattermost.com#desktop'
+                href='https://arabot.io#desktop'
             >
                 {'Click Me'}
             </ExternalLink>,
@@ -225,7 +225,7 @@ describe('components/external_link', () => {
 
         expect(screen.queryByText('Click Me')).toHaveAttribute(
             'href',
-            'https://mattermost.com/?utm_source=mattermost&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=#desktop',
+            'https://arabot.io/?utm_source=wassl&utm_medium=in-product-cloud&utm_content=test&uid=currentUserId&sid=&edition=team&server_version=#desktop',
         );
     });
 });

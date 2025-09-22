@@ -1,0 +1,28 @@
+.field-type-selector-menu-button {
+  width: 100%;
+  height: 40px;
+  justify-content: start;
+  border-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  font-weight: normal;
+}
+.field-type-selector-menu-button:hover, .field-type-selector-menu-button:focus {
+  border-color: transparent;
+  box-shadow: none;
+}
+.field-type-selector-menu-button:hover {
+  background: rgba(var(--center-channel-color-rgb), 0.04);
+}
+.field-type-selector-menu-button:focus, .field-type-selector-menu-button[aria-expanded=true] {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.field-type-selector-menu-button.deleted {
+  color: #D24B4E;
+  text-decoration: line-through;
+}
+.field-type-selector-menu-button.strong {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+}/*# sourceMappingURL=user_properties_type_menu.css.map */

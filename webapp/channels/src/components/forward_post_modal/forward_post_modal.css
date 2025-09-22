@@ -1,0 +1,140 @@
+.forward-post.modal-dialog {
+  margin-top: 64px;
+}
+.forward-post__body {
+  display: flex;
+  overflow: visible;
+  flex-direction: column;
+  color: var(--center-channel-color);
+  gap: 24px;
+}
+.forward-post__body .custom-textarea,
+.forward-post__body #forward_post_textbox {
+  min-height: 40px;
+  padding: 10px 16px;
+}
+.forward-post__body #forward_post_textbox {
+  overflow: auto;
+  border: none;
+  box-shadow: inset 0 0 0 1px rgba(var(--center-channel-color-rgb), 0.16);
+}
+.forward-post__body #forward_post_textbox:focus {
+  box-shadow: inset 0 0 0 2px var(--button-bg);
+}
+.forward-post__body #forward_post_textbox:focus:not(:focus-visible) {
+  box-shadow: inset 0 0 0 1px rgba(var(--center-channel-color-rgb), 0.16);
+}
+.forward-post__body #forward_post_textbox:focus:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--button-bg);
+}
+.forward-post__select {
+  position: relative;
+}
+.forward-post__select .option,
+.forward-post__select .singleValue {
+  top: 100%;
+  display: grid;
+  align-content: center;
+  align-items: center;
+  color: var(--center-channel-color);
+  gap: 12px;
+  grid-auto-columns: minmax(20%, max-content);
+  grid-template-columns: 24px 1fr;
+  grid-template-rows: 24px;
+}
+.forward-post__select .option svg,
+.forward-post__select .option .status-wrapper,
+.forward-post__select .option .status--group,
+.forward-post__select .singleValue svg,
+.forward-post__select .singleValue .status-wrapper,
+.forward-post__select .singleValue .status--group {
+  place-self: center;
+}
+.forward-post__select .option .status--group,
+.forward-post__select .singleValue .status--group {
+  display: flex;
+  width: 1.8rem;
+  height: 1.8rem;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  background-color: rgba(var(--center-channel-color-rgb), 0.12);
+}
+.forward-post__select .option .status-wrapper,
+.forward-post__select .singleValue .status-wrapper {
+  height: 2.4rem;
+}
+.forward-post__select .option__content,
+.forward-post__select .singleValue__content {
+  display: flex;
+  overflow: hidden;
+  max-width: 100%;
+  flex-direction: row;
+  gap: 8px;
+}
+.forward-post__select .option__content--text,
+.forward-post__select .singleValue__content--text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.forward-post__select .option__content--description,
+.forward-post__select .singleValue__content--description {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.forward-post__select .option__content .emoticon,
+.forward-post__select .singleValue__content .emoticon {
+  margin-left: 0;
+}
+.forward-post__select .option__team-name,
+.forward-post__select .singleValue__team-name {
+  overflow: hidden;
+  width: 100%;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  grid-column: 3/4;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.forward-post__post-preview--title {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.forward-post__post-preview--override {
+  padding: 2px 0;
+  pointer-events: none;
+}
+.forward-post__post-preview--override:not(.post--editing):not(.post--editing):hover {
+  background-color: transparent;
+}
+.forward-post__post-preview--override:not(.post--editing):not(.post--editing):hover .attachment__content.attachment__content--permalink {
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08);
+}
+
+.console__body .modal .GenericModal.forward-post,
+.app__body .modal .GenericModal.forward-post {
+  margin-top: 64px;
+}
+.console__body .modal .GenericModal.forward-post .modal-body,
+.app__body .modal .GenericModal.forward-post .modal-body {
+  max-height: calc(100vh - 128px - 61px - 88px);
+}
+.console__body .modal .GenericModal.forward-post .modal-body .form-control,
+.app__body .modal .GenericModal.forward-post .modal-body .form-control {
+  border: none;
+  box-shadow: none;
+}
+.console__body .modal .GenericModal.forward-post .modal-body .form-control#forward_post_textbox_placeholder,
+.app__body .modal .GenericModal.forward-post .modal-body .form-control#forward_post_textbox_placeholder {
+  opacity: 0.73 !important;
+}
+.console__body .modal .GenericModal.forward-post .modal-body .post-error,
+.app__body .modal .GenericModal.forward-post .modal-body .post-error {
+  position: relative;
+  top: 3px;
+  margin-bottom: 0;
+  font-size: 0.85em;
+  font-weight: normal;
+  opacity: 0.55;
+}/*# sourceMappingURL=forward_post_modal.css.map */

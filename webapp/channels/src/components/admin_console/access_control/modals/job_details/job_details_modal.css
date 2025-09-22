@@ -1,0 +1,93 @@
+#job-details-modal .modal-header {
+  padding: 16px 64px 4px 32px;
+}
+#job-details-modal .filtered-user-list {
+  height: 440px;
+  cursor: pointer;
+}
+#job-details-modal .modal-header-with-status {
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  font-weight: 600;
+  gap: 10px;
+}
+#job-details-modal .status-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+#job-details-modal .status-indicator.status-success {
+  background-color: var(--online-indicator);
+}
+#job-details-modal .status-indicator.status-error {
+  background-color: var(--error-text);
+}
+#job-details-modal .status-indicator.status-in-progress {
+  background-color: var(--away-indicator);
+}
+#job-details-modal .status-indicator.status-pending {
+  background-color: var(--offline-indicator);
+}
+#job-details-modal .filter-row--full {
+  position: relative;
+  padding: 0 32px;
+}
+#job-details-modal .filter-row--full .input-clear {
+  top: 16px;
+  right: 14px;
+}
+#job-details-modal .filter-row--full #searchIcon {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 42px;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  pointer-events: none;
+}
+#job-details-modal .filter-row--full #searchChannelsTextbox {
+  height: 48px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  box-shadow: none;
+  font-size: 16px;
+  padding-inline: 40px;
+}
+#job-details-modal .filter-row--full #searchChannelsTextbox::-moz-placeholder {
+  color: var(--center-channel-color);
+}
+#job-details-modal .filter-row--full #searchChannelsTextbox::placeholder {
+  color: var(--center-channel-color);
+}
+#job-details-modal .filter-row--full #searchChannelsTextbox:focus {
+  border: 2px solid var(--button-bg);
+}
+#job-details-modal .sync-job-channel-count-label {
+  display: flex;
+  margin: 10px 16px;
+  color: var(--center-channel-color-64);
+  font-size: 12px;
+}
+#job-details-modal .changes-cell {
+  text-align: center;
+}
+#job-details-modal .changes-cell .changes-summary .added {
+  color: var(--online-indicator);
+  font-weight: 600;
+}
+#job-details-modal .changes-cell .changes-summary .removed {
+  color: var(--error-text);
+  font-weight: 600;
+}
+#job-details-modal .more-modal__list .more-modal__details {
+  padding-left: 0;
+}
+#job-details-modal .error-status-content {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  padding: 0px 32px 32px;
+}
+#job-details-modal .error-status-content__title {
+  color: var(--error-text);
+}/*# sourceMappingURL=job_details_modal.css.map */

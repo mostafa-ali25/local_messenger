@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {formatWithRenderer} from 'utils/markdown';
@@ -113,9 +113,9 @@ describe('formatWithRenderer | LinkOnlyRenderer', () => {
         },
         {
             description: 'heading: multiline with header and links',
-            inputText: '###### H6 header\n[link 1](https://mattermost.com) - [link 2](https://mattermost.com)',
-            outputText: 'H6 header <a class="theme markdown__link" href="https://mattermost.com" target="_blank">' +
-            'link 1</a> - <a class="theme markdown__link" href="https://mattermost.com" target="_blank">link 2</a>',
+            inputText: '###### H6 header\n[link 1](https://arabot.io) - [link 2](https://arabot.io)',
+            outputText: 'H6 header <a class="theme markdown__link" href="https://arabot.io" target="_blank">' +
+            'link 1</a> - <a class="theme markdown__link" href="https://arabot.io" target="_blank">link 2</a>',
         },
         {
             description: 'list: 1. First ordered list item',
@@ -262,20 +262,20 @@ describe('formatWithRenderer | LinkOnlyRenderer', () => {
         },
         {
             description: 'link: link without a scheme',
-            inputText: 'Do you like www.mattermost.com?',
-            outputText: 'Do you like <a class="theme markdown__link" href="http://www.mattermost.com" target="_blank">' +
-            'www.mattermost.com</a>?',
+            inputText: 'Do you like www.arabot.io?',
+            outputText: 'Do you like <a class="theme markdown__link" href="http://www.arabot.io" target="_blank">' +
+            'www.arabot.io</a>?',
         },
         {
             description: 'link: link with a scheme',
-            inputText: 'Do you like http://www.mattermost.com?',
-            outputText: 'Do you like <a class="theme markdown__link" href="http://www.mattermost.com" target="_blank">' +
-            'http://www.mattermost.com</a>?',
+            inputText: 'Do you like http://www.arabot.io?',
+            outputText: 'Do you like <a class="theme markdown__link" href="http://www.arabot.io" target="_blank">' +
+            'http://www.arabot.io</a>?',
         },
         {
             description: 'link: link with a title',
-            inputText: 'Do you like [Mattermost](http://www.mattermost.com)?',
-            outputText: 'Do you like <a class="theme markdown__link" href="http://www.mattermost.com" target="_blank">' +
+            inputText: 'Do you like [Mattermost](http://www.arabot.io)?',
+            outputText: 'Do you like <a class="theme markdown__link" href="http://www.arabot.io" target="_blank">' +
             'Mattermost</a>?',
         },
         {
@@ -285,9 +285,9 @@ describe('formatWithRenderer | LinkOnlyRenderer', () => {
         },
         {
             description: 'link: link with a full-length punctuation',
-            inputText: 'Do you like https://mattermost.com/，這是第二個網址。?',
-            outputText: 'Do you like <a class="theme markdown__link" href="https://mattermost.com/" target="_blank">' +
-                'https://mattermost.com/</a>，這是第二個網址。?',
+            inputText: 'Do you like https://arabot.io/，這是第二個網址。?',
+            outputText: 'Do you like <a class="theme markdown__link" href="https://arabot.io/" target="_blank">' +
+                'https://arabot.io/</a>，這是第二個網址。?',
         },
     ];
 

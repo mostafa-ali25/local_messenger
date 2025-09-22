@@ -1,0 +1,548 @@
+.user-groups-modal-create.modal-dialog,
+.user-groups-modal-update.modal-dialog,
+.view-user-groups-modal.modal-dialog,
+.user-groups-modal.modal-dialog {
+  margin-top: 50px;
+}
+.user-groups-modal-create .modal-content,
+.user-groups-modal-update .modal-content,
+.view-user-groups-modal .modal-content,
+.user-groups-modal .modal-content {
+  border-radius: 8px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_banner,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_banner,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_banner,
+.user-groups-modal .modal-content .ad_ldap_upsell_banner {
+  position: sticky;
+  z-index: 4;
+  right: 12px;
+  bottom: 6px;
+  left: 12px;
+  display: flex;
+  height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 8px;
+  border-radius: 8px;
+  margin: 0 12px;
+  background-color: var(--sidebar-active-border);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+  color: var(--button-color);
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_banner .message,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_banner .message,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_banner .message,
+.user-groups-modal .modal-content .ad_ldap_upsell_banner .message {
+  display: flex;
+  gap: 8px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_banner .btn-container,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_banner .btn-container,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_banner .btn-container,
+.user-groups-modal .modal-content .ad_ldap_upsell_banner .btn-container {
+  display: flex;
+  gap: 13px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_banner .banner-close,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_banner .banner-close,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_banner .banner-close,
+.user-groups-modal .modal-content .ad_ldap_upsell_banner .banner-close {
+  height: 4rem;
+  border: none;
+  margin-top: 0;
+  background: none;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 18px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_banner .ad-ldap-banner-btn,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_banner .ad-ldap-banner-btn,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_banner .ad-ldap-banner-btn,
+.user-groups-modal .modal-content .ad_ldap_upsell_banner .ad-ldap-banner-btn {
+  border: none;
+  background: none;
+  color: var(--button-color);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  border-radius: 0 0 8px 8px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .upsell-confirm-backdrop,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .upsell-confirm-backdrop,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .upsell-confirm-backdrop,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .upsell-confirm-backdrop {
+  position: fixed;
+  z-index: 5;
+  bottom: 164px;
+  width: 100%;
+  height: calc(100% - 164px);
+  background: rgba(0, 0, 0, 0.16);
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .upsell-confirm-foreground,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .upsell-confirm-foreground,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .upsell-confirm-foreground,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .upsell-confirm-foreground {
+  height: 148px;
+  padding: 16px 32px;
+  background: var(--button-color);
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .title,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .title,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .title,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .title {
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .subtitle,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .subtitle,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .subtitle,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .subtitle {
+  color: var(--center-channel-color);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .btns-container,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .btns-container,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container {
+  display: flex;
+  justify-content: right;
+  gap: 10px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .btns-container .confrim-btn,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .btns-container .confrim-btn,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .confrim-btn,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .confrim-btn {
+  width: 100px;
+  height: 32px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  background: rgba(28, 88, 217, 0.08);
+  color: var(--button-bg);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 10px;
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .btns-container .learn-more,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .btns-container .learn-more,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .learn-more,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .learn-more {
+  background: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}
+.user-groups-modal-create .modal-content .ad_ldap_upsell_confirm .btns-container .continue,
+.user-groups-modal-update .modal-content .ad_ldap_upsell_confirm .btns-container .continue,
+.view-user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .continue,
+.user-groups-modal .modal-content .ad_ldap_upsell_confirm .btns-container .continue {
+  background: var(--button-bg);
+  color: var(--button-color);
+}
+.user-groups-modal-create .modal-content .GenericModal__header,
+.user-groups-modal-update .modal-content .GenericModal__header,
+.view-user-groups-modal .modal-content .GenericModal__header,
+.user-groups-modal .modal-content .GenericModal__header {
+  display: flex;
+}
+.user-groups-modal-create .modal-body,
+.user-groups-modal-update .modal-body,
+.view-user-groups-modal .modal-body,
+.user-groups-modal .modal-body {
+  max-height: 100%;
+  padding: 0;
+}
+.user-groups-modal-create .modal-body .no-results__wrapper,
+.user-groups-modal-update .modal-body .no-results__wrapper,
+.view-user-groups-modal .modal-body .no-results__wrapper,
+.user-groups-modal .modal-body .no-results__wrapper {
+  max-width: 350px;
+  padding-bottom: 60px;
+}
+.user-groups-modal-create .modal-body .user-groups-search,
+.user-groups-modal-update .modal-body .user-groups-search,
+.view-user-groups-modal .modal-body .user-groups-search,
+.user-groups-modal .modal-body .user-groups-search {
+  position: relative;
+  margin: 6px 32px 8px;
+}
+.user-groups-modal-create .modal-body .user-groups-search .Input_container .Input_wrapper,
+.user-groups-modal-update .modal-body .user-groups-search .Input_container .Input_wrapper,
+.view-user-groups-modal .modal-body .user-groups-search .Input_container .Input_wrapper,
+.user-groups-modal .modal-body .user-groups-search .Input_container .Input_wrapper {
+  margin: 6px 0;
+  line-height: 38px;
+}
+.user-groups-modal-create .modal-body .user-groups-search .Input_container .Input.form-control,
+.user-groups-modal-update .modal-body .user-groups-search .Input_container .Input.form-control,
+.view-user-groups-modal .modal-body .user-groups-search .Input_container .Input.form-control,
+.user-groups-modal .modal-body .user-groups-search .Input_container .Input.form-control {
+  height: 34px;
+  border: none;
+  font-size: 14px;
+  line-height: 38px;
+}
+.user-groups-modal-create .modal-body .user-groups-search .fa-search,
+.user-groups-modal-update .modal-body .user-groups-search .fa-search,
+.view-user-groups-modal .modal-body .user-groups-search .fa-search,
+.user-groups-modal .modal-body .user-groups-search .fa-search {
+  position: absolute;
+  top: 15px;
+  left: 16px;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  font-size: 16px;
+  pointer-events: none;
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown,
+.user-groups-modal-update .modal-body .more-modal__dropdown,
+.view-user-groups-modal .modal-body .more-modal__dropdown,
+.user-groups-modal .modal-body .more-modal__dropdown {
+  width: 100%;
+  padding: 0 32px 24px;
+  border-bottom: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown #groupsFilterDropdown,
+.user-groups-modal-update .modal-body .more-modal__dropdown #groupsFilterDropdown,
+.view-user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown,
+.user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown {
+  display: inline-flex;
+  padding: 6px;
+  border: none;
+  border-radius: 4px;
+  background: none;
+  line-height: 12px;
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown #groupsFilterDropdown:hover,
+.user-groups-modal-update .modal-body .more-modal__dropdown #groupsFilterDropdown:hover,
+.view-user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown:hover,
+.user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown:hover {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown #groupsFilterDropdown:active,
+.user-groups-modal-update .modal-body .more-modal__dropdown #groupsFilterDropdown:active,
+.view-user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown:active,
+.user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown:active {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown #groupsFilterDropdown span,
+.user-groups-modal-update .modal-body .more-modal__dropdown #groupsFilterDropdown span,
+.view-user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown span,
+.user-groups-modal .modal-body .more-modal__dropdown #groupsFilterDropdown span {
+  color: var(--button-bg);
+  font-size: 12px;
+  line-height: 12px;
+  white-space: nowrap;
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown .groups-filter-btn span,
+.user-groups-modal-update .modal-body .more-modal__dropdown .groups-filter-btn span,
+.view-user-groups-modal .modal-body .more-modal__dropdown .groups-filter-btn span,
+.user-groups-modal .modal-body .more-modal__dropdown .groups-filter-btn span {
+  width: 100%;
+}
+.user-groups-modal-create .modal-body .more-modal__dropdown .groups-filter-btn span i,
+.user-groups-modal-update .modal-body .more-modal__dropdown .groups-filter-btn span i,
+.view-user-groups-modal .modal-body .more-modal__dropdown .groups-filter-btn span i,
+.user-groups-modal .modal-body .more-modal__dropdown .groups-filter-btn span i {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  color: var(--button-bg);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content,
+.user-groups-modal-update .modal-body .user-groups-modal__content,
+.view-user-groups-modal .modal-body .user-groups-modal__content,
+.user-groups-modal .modal-body .user-groups-modal__content {
+  overflow: auto;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list {
+  position: relative;
+  max-height: 460px;
+  padding-top: 24px;
+  padding-bottom: 16px;
+  overflow-y: scroll;
+  overflow-y: overlay;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar {
+  width: 20px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-track,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-track,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-track,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-thumb,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-thumb,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-thumb,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list::-webkit-scrollbar-thumb {
+  border: 8px rgba(0, 0, 0, 0) solid;
+  border-radius: 9999px;
+  background: rgba(var(--center-channel-color-rgb), 0.24);
+  background-clip: padding-box;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row {
+  display: flex;
+  align-items: center;
+  padding: 14px 32px;
+  border: none;
+  background: none;
+  line-height: 38px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row:hover,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row:hover,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:hover,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:hover {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+  cursor: pointer;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row:active,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row:active,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:active,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:active {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name,
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name {
+  display: block;
+  overflow: hidden;
+  max-width: 200px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name i,
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name i,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name i,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name i,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name i,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name i,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-display-name i,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name i {
+  color: rgba(var(--center-channel-color-rgb), 0.56);
+  font-size: 16px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-name {
+  padding-left: 8px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-member-count,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-member-count,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-member-count,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-member-count {
+  margin-right: 8px;
+  margin-left: auto;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+  line-height: 16px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action {
+  width: 24px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper {
+  width: 24px;
+  margin-left: auto;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper .Menu,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper .Menu,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper .Menu,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .MenuWrapper .Menu {
+  position: absolute;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  margin-top: 8px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text {
+  font-size: 14px;
+  line-height: 20px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text.leave-group-action,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text.leave-group-action,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text.leave-group-action,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text.leave-group-action {
+  color: var(--dnd-indicator);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text span.icon,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text span.icon,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text span.icon,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action .group-actions-menu span.MenuItem__primary-text span.icon {
+  display: inline-flex;
+  width: auto;
+  height: auto;
+  align-self: center;
+  padding-right: 12px;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  font-size: 18px;
+  line-height: 18px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 6px;
+  border: none;
+  border-radius: 4px;
+  margin-left: auto;
+  background: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  text-decoration: none;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:hover,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:hover,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:hover,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:hover {
+  border-radius: 4px;
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+  color: rgba(var(--center-channel-color-rgb), 0.8);
+  fill: rgba(var(--center-channel-color-rgb), 0.8);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:active,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:active,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:active,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper:active {
+  background-color: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper i.icon,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper i.icon,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper i.icon,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row .group-action button.action-wrapper i.icon {
+  font-size: 16px;
+  line-height: 16px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .group-row:hover .group-action button.action-wrapper i,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .group-row:hover .group-action button.action-wrapper i,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:hover .group-action button.action-wrapper i,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .group-row:hover .group-action button.action-wrapper i {
+  display: flex;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content.user-groups-list .loading-screen,
+.user-groups-modal-update .modal-body .user-groups-modal__content.user-groups-list .loading-screen,
+.view-user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .loading-screen,
+.user-groups-modal .modal-body .user-groups-modal__content.user-groups-list .loading-screen {
+  position: fixed;
+  bottom: 0;
+  height: 60px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-name-input-wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-name-input-wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper {
+  padding: 6px 32px 12px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container :focus,
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container :focus,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container :focus,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container :focus,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container :focus,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container :focus,
+.user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container :focus,
+.user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container :focus {
+  border-color: transparent;
+  box-shadow: none;
+  outline-style: none;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input_wrapper,
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input_wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input_wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input_wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input_wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input_wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input_wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input_wrapper {
+  margin: 6px 0;
+  line-height: 38px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input,
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input,
+.user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper .Input_container .Input,
+.user-groups-modal .modal-body .user-groups-modal__content .group-name-input-wrapper .Input_container .Input {
+  font-size: 14px;
+  line-height: 38px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-mention-input-wrapper {
+  padding: 12px 32px 24px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-add-people-fieldset,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-add-people-fieldset,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-add-people-fieldset,
+.user-groups-modal .modal-body .user-groups-modal__content .group-add-people-fieldset {
+  margin-top: 20px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-add-people-fieldset legend,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-add-people-fieldset legend,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-add-people-fieldset legend,
+.user-groups-modal .modal-body .user-groups-modal__content .group-add-people-fieldset legend {
+  padding: 0 32px;
+  border: none;
+  margin-bottom: 10px;
+  color: inherit;
+  font-family: Metropolis, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.user-groups-modal-create .modal-body .user-groups-modal__content .group-add-user .multi-select__wrapper,
+.user-groups-modal-update .modal-body .user-groups-modal__content .group-add-user .multi-select__wrapper,
+.view-user-groups-modal .modal-body .user-groups-modal__content .group-add-user .multi-select__wrapper,
+.user-groups-modal .modal-body .user-groups-modal__content .group-add-user .multi-select__wrapper {
+  margin-top: 0;
+}/*# sourceMappingURL=user_groups_modal.css.map */

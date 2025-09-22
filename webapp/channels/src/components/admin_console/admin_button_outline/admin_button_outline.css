@@ -1,0 +1,9 @@
+.AdminButtonOutline.btn.admin-btn-default {
+  border: solid 1px #165dba !important;
+  margin-right: 8px;
+  background-color: transparent !important;
+  color: #165dba;
+}
+.AdminButtonOutline.btn.admin-btn-default:hover, .AdminButtonOutline.btn.admin-btn-default:active, .AdminButtonOutline.btn.admin-btn-default:focus, .AdminButtonOutline.btn.admin-btn-default:active:focus {
+  color: #165dba;
+}/*# sourceMappingURL=admin_button_outline.css.map */

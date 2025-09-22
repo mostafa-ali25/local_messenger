@@ -1,0 +1,20 @@
+.modal-info-tab-content {
+  display: flex;
+}
+.modal-info-tab-content .name-description-container {
+  flex: 2;
+}
+.modal-info-tab-content .description-section-input .Input_fieldset {
+  height: 100%;
+}
+.modal-info-tab-content #teamName,
+.modal-info-tab-content #teamDescription {
+  background-color: unset;
+}
+.modal-info-tab-content .description-setting-item {
+  margin-top: 24px;
+}
+
+.modal-header {
+  background-color: var(--center-channel-bg);
+}/*# sourceMappingURL=team_info_tab.css.map */

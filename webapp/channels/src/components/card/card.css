@@ -1,0 +1,99 @@
+.Card {
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+  border-radius: 4px;
+  background-color: var(--center-channel-bg);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease-in-out;
+}
+.Card + .Card {
+  margin-top: 16px;
+}
+.Card.expanded {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+.Card:not(.expanded):hover {
+  border-color: rgba(var(--center-channel-color-rgb), 0.16);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+  transition-duration: 0.15s;
+}
+.Card.console {
+  width: 100%;
+  border: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.08);
+  border-radius: 2px;
+  margin-bottom: 20px;
+  background-color: var(--sys-center-channel-bg);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08);
+  color: var(--sys-center-channel-color);
+}
+.Card.console .Card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 32px 24px 32px;
+  border-bottom: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.08);
+}
+.Card.console .Card__header .text-top {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.Card.console .Card__header .text-bottom {
+  margin-right: 24px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.Card.console .Card__header .content-button {
+  height: 32px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 9.5px;
+  white-space: nowrap;
+}
+.Card.console .Card__header .content-button.primary {
+  background: var(--sys-button-bg);
+  color: var(--sys-button-color);
+}
+.Card.console .Card__header .Card__hr {
+  display: none;
+}
+.Card.console .Card__body {
+  overflow: visible;
+}
+.Card.console .Card__body.expanding {
+  transition: none;
+}
+.Card.console .Card__body.expanded {
+  margin: 28px 32px;
+}
+
+.Card__header hr.Card__hr {
+  border-color: rgba(var(--center-channel-color-rgb), 0.08);
+  margin: 0 12px;
+}
+
+.Card__body {
+  overflow: hidden;
+  height: 0;
+  margin: 0 12px;
+}
+.Card__body.expanding {
+  transition-duration: 0.3s;
+  transition-property: height, margin;
+  transition-timing-function: ease-in-out;
+}
+.Card__body.expanded {
+  margin: 12px;
+}
+.Card__body.expanded:not(.expanding) {
+  height: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .Card + .Card {
+    margin-top: 12px;
+  }
+}/*# sourceMappingURL=card.css.map */

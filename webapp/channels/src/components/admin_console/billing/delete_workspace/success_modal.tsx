@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -33,7 +33,7 @@ export default function DeleteWorkspaceSuccessModal() {
     const buttonText = (
         <FormattedMessage
             id='delete_success_modal.button_text'
-            defaultMessage={'Go to mattermost.com'}
+            defaultMessage={'Go to arabot.io'}
         />
     );
 

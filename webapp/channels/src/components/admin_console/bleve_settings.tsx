@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -142,7 +142,7 @@ export default class BleveSettings extends OLDAdminSettings<Props, State> {
                             values={{
                                 link: (chunks) => (
                                     <ExternalLink
-                                        href='https://docs.mattermost.com/deploy/bleve-search.html'
+                                        href='https://docs.arabot.io/deploy/bleve-search.html'
                                         location='bleve_settings'
                                     >
                                         {chunks}

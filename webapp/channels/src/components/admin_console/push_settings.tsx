@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -190,11 +190,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
             pushServerHelpText = (
                 <FormattedMessage
                     id='admin.email.mhpnsHelp'
-                    defaultMessage='Download <linkIOS>Mattermost iOS app</linkIOS> from iTunes. Download <linkAndroid>Mattermost Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Mattermost Hosted Push Notification Service</linkHPNS>.'
+                    defaultMessage='Download <linkIOS>Wassl iOS app</linkIOS> from iTunes. Download <linkAndroid>Wassl Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Wassl Hosted Push Notification Service</linkHPNS>.'
                     values={{
                         linkIOS: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/ios-app/'
+                                href='https://arabot.io/pl/ios-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -202,7 +202,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         ),
                         linkAndroid: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/android-app/'
+                                href='https://arabot.io/pl/android-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -223,11 +223,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
             pushServerHelpText = (
                 <FormattedMessage
                     id='admin.email.mtpnsHelp'
-                    defaultMessage='Download <linkIOS>Mattermost iOS app</linkIOS> from iTunes. Download <linkAndroid>Mattermost Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Mattermost Hosted Push Notification Service</linkHPNS>.'
+                    defaultMessage='Download <linkIOS>Wassl iOS app</linkIOS> from iTunes. Download <linkAndroid>Wassl Android app</linkAndroid> from Google Play. Learn more about the <linkHPNS>Wassl Hosted Push Notification Service</linkHPNS>.'
                     values={{
                         linkIOS: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/ios-app/'
+                                href='https://arabot.io/pl/ios-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -235,7 +235,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         ),
                         linkAndroid: (msg) => (
                             <ExternalLink
-                                href='https://mattermost.com/pl/android-app/'
+                                href='https://arabot.io/pl/android-app/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -260,7 +260,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                     values={{
                         link: (msg) => (
                             <ExternalLink
-                                href='https://docs.mattermost.com/'
+                                href='https://docs.arabot.io/'
                                 location='push_settings'
                             >
                                 {msg}
@@ -285,11 +285,11 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                         />
                         <FormattedMessage
                             id='admin.email.agreeHPNS'
-                            defaultMessage=' I understand and accept the Mattermost Hosted Push Notification Service <linkTerms>Terms of Service</linkTerms> and <linkPrivacy>Privacy Policy</linkPrivacy>.'
+                            defaultMessage=' I understand and accept the Wassl Hosted Push Notification Service <linkTerms>Terms of Service</linkTerms> and <linkPrivacy>Privacy Policy</linkPrivacy>.'
                             values={{
                                 linkTerms: (msg) => (
                                     <ExternalLink
-                                        href='https://mattermost.com/hpns-terms/'
+                                        href='https://arabot.io/hpns-terms/'
                                         location='push_settings'
                                     >
                                         {msg}
@@ -297,7 +297,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                                 ),
                                 linkPrivacy: (msg) => (
                                     <ExternalLink
-                                        href='https://mattermost.com/data-processing-addendum/'
+                                        href='https://arabot.io/data-processing-addendum/'
                                         location='push_settings'
                                     >
                                         {msg}
@@ -352,7 +352,7 @@ class PushSettings extends OLDAdminSettings<Props, State> {
                 <TextSetting
                     id='pushNotificationServer'
                     label={<FormattedMessage {...messages.pushServerTitle}/>}
-                    placeholder={defineMessage({id: 'admin.email.pushServerEx', defaultMessage: 'E.g.: "https://push-test.mattermost.com"'})}
+                    placeholder={defineMessage({id: 'admin.email.pushServerEx', defaultMessage: 'E.g.: "https://push-test.arabot.io"'})}
                     helpText={pushServerHelpText}
                     value={this.state.pushNotificationServer}
                     onChange={this.handleChange}

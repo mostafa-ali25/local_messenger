@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -25,15 +25,15 @@ jest.mock('react-redux', () => ({
 
 describe('components/marketplace/', () => {
     const samplePlugin: MarketplacePlugin = {
-        homepage_url: 'https://github.com/mattermost/mattermost-plugin-nps',
-        download_url: 'https://github.com/mattermost/mattermost-plugin-nps/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
+        homepage_url: 'https://github.com/araabot/wassl-plugin-nps',
+        download_url: 'https://github.com/araabot/wassl-plugin-nps/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
         author_type: AuthorType.Mattermost,
         release_stage: ReleaseStage.Production,
         enterprise: false,
         manifest: {
             id: 'com.mattermost.nps',
             name: 'User Satisfaction Surveys',
-            description: 'This plugin sends quarterly user satisfaction surveys to gather feedback and help improve Mattermost',
+            description: 'This plugin sends quarterly user satisfaction surveys to gather feedback and help improve Wassl',
             version: '1.0.3',
             min_server_version: '5.14.0',
         },
@@ -41,8 +41,8 @@ describe('components/marketplace/', () => {
     };
 
     const sampleInstalledPlugin: MarketplacePlugin = {
-        homepage_url: 'https://github.com/mattermost/mattermost-test',
-        download_url: 'https://github.com/mattermost/mattermost-test/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
+        homepage_url: 'https://github.com/araabot/wassl-test',
+        download_url: 'https://github.com/araabot/wassl-test/releases/download/v1.0.3/com.mattermost.nps-1.0.3.tar.gz',
         author_type: AuthorType.Mattermost,
         release_stage: ReleaseStage.Production,
         enterprise: false,

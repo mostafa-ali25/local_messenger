@@ -1,0 +1,106 @@
+.GlobalThreads___title span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rhs-open #channel_view.channel-view:has(.GlobalThreads) {
+  padding-right: 0;
+}
+.rhs-open #channel_view.channel-view:has(.GlobalThreads) .ThreadPane,
+.rhs-open #channel_view.channel-view:has(.GlobalThreads) .no-results__holder {
+  padding-right: 18px;
+}
+
+.GlobalThreads {
+  /* === Responsiveness === */
+  --list: minmax(min-content, 300px);
+  --pane: auto;
+  display: grid;
+  overflow: hidden;
+  grid-template-areas: "list pane";
+  grid-template-columns: var(--list) var(--pane);
+  grid-template-rows: 1fr;
+}
+.GlobalThreads .GlobalThreads___header {
+  border-bottom: var(--border-default);
+  grid-area: header;
+}
+.GlobalThreads .channel-header__icon,
+.GlobalThreads .search__form {
+  margin-top: 1px;
+}
+.GlobalThreads .ThreadList {
+  grid-area: list;
+}
+.GlobalThreads .ThreadPane,
+.GlobalThreads .ThreadList + .no-results__holder {
+  box-shadow: var(--elevation-2);
+  grid-area: pane;
+  outline: var(--border-light);
+}
+.GlobalThreads > .no-results__holder {
+  grid-area: list/list/pane/pane;
+}
+@media screen and (max-width: 1020px) {
+  .GlobalThreads > .no-results__holder {
+    grid-area: main;
+  }
+}
+.GlobalThreads .no-results__wrapper svg {
+  margin-bottom: 20px;
+}
+.GlobalThreads .no-results__subtitle {
+  max-width: 378px;
+}
+.GlobalThreads .ThreadPane {
+  position: relative;
+  overflow: hidden;
+}
+@media screen and (max-width: 1020px) {
+  .GlobalThreads {
+    grid-template-areas: "main main";
+  }
+  .GlobalThreads:not(.thread-selected) .ThreadList {
+    grid-area: main;
+  }
+  .GlobalThreads:not(.thread-selected) .ThreadPane,
+  .GlobalThreads:not(.thread-selected) .ThreadList + .no-results__holder {
+    display: none;
+  }
+  .GlobalThreads.thread-selected .ThreadList {
+    display: none;
+  }
+  .GlobalThreads.thread-selected .ThreadPane {
+    grid-area: main;
+  }
+  .GlobalThreads.thread-selected .ThreadPane .Header {
+    padding-left: 5px;
+  }
+  .GlobalThreads.thread-selected .ThreadPane .back {
+    display: unset;
+  }
+}
+@media screen and (max-width: 768px) {
+  .GlobalThreads > .Header {
+    display: none;
+  }
+  .GlobalThreads .Header {
+    border-top: var(--border-default);
+  }
+}
+@media screen and (min-width: 1021px) {
+  .GlobalThreads {
+    --list: minmax(min-content, 350px);
+  }
+}
+@media screen and (min-width: 1267px) {
+  .GlobalThreads {
+    --list: minmax(min-content, 400px);
+  }
+}
+@media screen and (min-width: 1680px) {
+  .GlobalThreads {
+    --list: minmax(min-content, 500px);
+  }
+}/*# sourceMappingURL=global_threads.css.map */

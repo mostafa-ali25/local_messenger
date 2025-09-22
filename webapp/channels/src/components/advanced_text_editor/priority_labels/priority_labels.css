@@ -1,0 +1,36 @@
+.priorityLabelsContainer {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px 0;
+  gap: 6px;
+}
+.priorityLabelsContainer:hover .priorityLabelsClose {
+  visibility: visible;
+}
+.priorityLabelsContainer .priorityLabelsClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -1px;
+  color: rgb(var(--center-channel-color));
+  font-size: 17px;
+  opacity: 0.73;
+  visibility: hidden;
+}
+.priorityLabelsContainer span.icon {
+  font-size: 14px;
+}
+.priorityLabelsContainer span.icon.icon-bell-ring-outline {
+  color: var(--dnd-indicator);
+}
+.priorityLabelsContainer span.icon.icon-check-circle-outline {
+  color: var(--online-indicator);
+}
+.priorityLabelsContainer span.icon.icon-check-circle-outline.hasError {
+  color: var(--dnd-indicator);
+}
+.priorityLabelsContainer .priorityLabelsError {
+  color: var(--dnd-indicator);
+  font-size: 11px;
+  font-weight: 600;
+}/*# sourceMappingURL=priority_labels.css.map */

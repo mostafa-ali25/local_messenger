@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {useIntl} from 'react-intl';
@@ -69,7 +69,7 @@ const usesLDAP = async (
 };
 
 // // commented out for now.
-// // @see discussion here: https://github.com/mattermost/mattermost-webapp/pull/9822#discussion_r806879385
+// // @see discussion here: https://github.com/araabot/wassl-webapp/pull/9822#discussion_r806879385
 // const fetchGuestAccounts = async (
 //     config: Partial<AdminConfig>,
 //     analytics: AnalyticsState | undefined,
@@ -109,7 +109,7 @@ const usesLDAP = async (
 //             defaultMessage: 'Several user accounts are using different domains than your Site URL. You can control user access to channels and teams with guest accounts. We recommend starting an Enterprise trial and enabling Guest Access.',
 //         }),
 //         ...options.trialOrEnterpriseCtaConfig,
-//         infoUrl: 'https://docs.mattermost.com/onboard/guest-accounts.html',
+//         infoUrl: 'https://docs.arabot.io/onboard/guest-accounts.html',
 //         infoText: formatMessage({id: 'admin.reporting.workspace_optimization.cta.learnMore', defaultMessage: 'Learn more'}),
 //         telemetryAction: 'guest-accounts',
 //         status,

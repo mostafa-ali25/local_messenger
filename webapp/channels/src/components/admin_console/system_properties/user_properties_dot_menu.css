@@ -1,0 +1,37 @@
+.user-property-field-dotmenu-menu-button {
+  height: 40px;
+  justify-content: start;
+  border-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  font-weight: normal;
+}
+.user-property-field-dotmenu-menu-button:hover, .user-property-field-dotmenu-menu-button:focus {
+  border-color: transparent;
+  box-shadow: none;
+}
+.user-property-field-dotmenu-menu-button:hover {
+  background: rgba(var(--center-channel-color-rgb), 0.04);
+}
+.user-property-field-dotmenu-menu-button:focus, .user-property-field-dotmenu-menu-button[aria-expanded=true] {
+  background: rgba(var(--button-bg-rgb), 0.08);
+}
+.user-property-field-dotmenu-menu-button.deleted {
+  color: #D24B4E;
+  text-decoration: line-through;
+}
+.user-property-field-dotmenu-menu-button.strong {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.user-property-field-dotmenu__chip {
+  padding: 4px 12px;
+  border-radius: 12px;
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+  color: var(--center-channel-color);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+}/*# sourceMappingURL=user_properties_dot_menu.css.map */

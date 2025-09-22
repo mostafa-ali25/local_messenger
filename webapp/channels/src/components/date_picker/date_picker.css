@@ -1,0 +1,98 @@
+.date-picker__wrapper {
+  position: relative;
+}
+.date-picker__popper {
+  padding: 16px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  background: var(--center-channel-bg);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.rdp {
+  --rdp-accent-color: var(--button-bg);
+  --rdp-background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  --rdp-cell-size: 36px;
+  margin: 0;
+}
+.rdp .rdp-caption {
+  padding: 4px;
+}
+.rdp .rdp-caption .rdp-caption_label {
+  color: var(--center-channel-color);
+  font-family: "Metropolis";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+}
+.rdp .rdp-head_cell {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-family: "Open Sans";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+.rdp .rdp-cell {
+  padding: 4px;
+}
+.rdp .rdp-button {
+  font-weight: 600;
+}
+.rdp .rdp-button.rdp-day {
+  color: var(--center-channel-color);
+}
+.rdp .rdp-button.rdp-day_selected {
+  color: var(--button-color);
+}
+.rdp .rdp-button.rdp-day_selected:focus-visible:not([disabled]) {
+  background-color: var(--rdp-accent-color);
+}
+.rdp .rdp-button.rdp-day_selected:hover {
+  background-color: var(--rdp-accent-color);
+  color: var(--button-color);
+}
+.rdp .rdp-button:hover {
+  background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  color: var(--center-channel-color);
+}
+.rdp .rdp-button:active {
+  background-color: rgba(var(--button-bg-rgb), 0.12);
+  color: var(--button-bg);
+}
+.rdp .rdp-button[disabled] {
+  color: rgba(var(--center-channel-color-rgb), 0.32);
+  opacity: unset;
+}
+.rdp .rdp-button[disabled]:hover {
+  background-color: transparent;
+}
+.rdp .rdp-button.rdp-nav_button {
+  border-radius: 4px;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.rdp .rdp-button.rdp-nav_button_previous {
+  margin-right: 8px;
+}
+.rdp .rdp-button.rdp-nav_button .icon {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+}
+.rdp .rdp-button.rdp-nav_button:hover {
+  background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.rdp .rdp-button.rdp-nav_button:active {
+  background-color: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}
+.rdp .rdp-button.rdp-nav_button[disabled] {
+  color: rgba(var(--center-channel-color-rgb), 0.32);
+}
+.rdp .rdp-button.rdp-nav_button[disabled]:hover {
+  background-color: transparent;
+}/*# sourceMappingURL=date_picker.css.map */

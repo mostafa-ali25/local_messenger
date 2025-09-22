@@ -1,0 +1,261 @@
+.error, .WorkspaceOptimizationDashboard button[class*=" StyledChip"].error,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].error {
+  color: var(--sys-error-text);
+}
+
+.info, .WorkspaceOptimizationDashboard button[class*=" StyledChip"].info,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].info {
+  color: var(--sys-sidebar-text-active-border);
+}
+
+.warning, .WorkspaceOptimizationDashboard button[class*=" StyledChip"].warning,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].warning {
+  color: var(--sys-away-indicator-dark);
+}
+
+.ok, .WorkspaceOptimizationDashboard button[class*=" StyledChip"].ok,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].ok {
+  color: var(--sys-online-indicator);
+}
+
+.scoreGraph, .WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .successImageScore, .WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .alertImageScore {
+  display: flex;
+  width: 112px;
+  height: 112px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.WorkspaceOptimizationDashboard button[class*=" StyledChip"],
+.WorkspaceOptimizationDashboard button[class^=StyledChip] {
+  width: 120px;
+  height: 24px;
+  justify-content: space-around;
+  border: none;
+  margin-right: 8px;
+  margin-bottom: 0;
+  box-shadow: none;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: bold;
+  line-height: 16px;
+  text-align: center;
+}
+.WorkspaceOptimizationDashboard button[class*=" StyledChip"].error,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].error {
+  background-color: rgba(var(--sys-error-text-color-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard button[class*=" StyledChip"].info,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].info {
+  background-color: rgba(var(--sys-sidebar-text-active-border-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard button[class*=" StyledChip"].warning,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].warning {
+  background-color: rgba(var(--sys-away-indicator-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard button[class*=" StyledChip"].ok,
+.WorkspaceOptimizationDashboard button[class^=StyledChip].ok {
+  background-color: rgba(var(--sys-online-indicator-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard div.OverallScore {
+  display: flex;
+  width: 872px;
+  box-sizing: border-box;
+  align-items: center;
+  padding: 24px;
+  border: 1px solid rgba(var(--sys-denim-center-channel-text-rgb), 0.08) !important;
+  border-radius: 4px;
+  margin-left: 4px;
+  background: var(--sys-center-channel-bg);
+  box-shadow: var(--elevation-1);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg {
+  display: flex;
+  width: 140px;
+  height: 140px;
+  align-items: center;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .alertImageScore {
+  background-color: rgba(var(--sys-error-text-color-rgb), 0.3);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .successImageScore {
+  background-color: rgba(var(--sys-online-indicator-rgb), 0.3);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart {
+  display: block;
+  margin: 5px auto;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart.warning .circle {
+  stroke: var(--sys-away-indicator);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart.success .circle {
+  stroke: var(--sys-online-indicator);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart.info .circle {
+  stroke: var(--sys-sidebar-text-active-border);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart.error .circle {
+  stroke: var(--sys-error-text);
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart .circle {
+  animation: progress 1s ease-out forwards;
+  fill: none;
+  stroke-width: 3.55;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__scoreEllipseSvg .CircularChart .circular-chart .percentageOrNumber {
+  font-family: Metropolis;
+  font-size: 0.65em;
+  font-weight: 550;
+}
+@keyframes progress {
+  0% {
+    stroke-dasharray: 0 100;
+  }
+}
+.WorkspaceOptimizationDashboard div.OverallScore__content {
+  display: flex;
+  flex-direction: column;
+  margin-left: 24px;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__content__title {
+  margin-bottom: 8px;
+  color: var(--sys-denim-center-channel-text);
+  font-family: Metropolis, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__content__description {
+  margin-bottom: 24px;
+  color: var(--sys-denim-center-channel-text);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 20px;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__content__chips {
+  display: flex;
+  flex-direction: row;
+}
+.WorkspaceOptimizationDashboard div.OverallScore__content__chips button[class*=" StyledChip"],
+.WorkspaceOptimizationDashboard div.OverallScore__content__chips button[class^=StyledChip] {
+  width: 180px;
+  height: 32px;
+  margin-right: 16px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion {
+  width: 872px;
+  margin-left: 4px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card {
+  overflow: hidden;
+  box-sizing: border-box;
+  border: var(--border-light);
+  border-radius: var(--radius-s);
+  margin-top: 16px;
+  background-color: var(--sys-center-channel-bg);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card:has(.accordion-card-header[role=button]):hover {
+  border: var(--border-dark);
+  box-shadow: var(--elevation-2);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header {
+  max-height: 92px;
+  padding: 0;
+  background-color: var(--sys-center-channel-bg);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__icon {
+  padding: 0;
+  margin: 24px 0 24px 24px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__icon div {
+  z-index: 1;
+  display: flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(var(--sys-denim-center-channel-text-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__icon div.success {
+  background-color: rgba(var(--sys-online-indicator-rgb), 0.16);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__icon div.success svg {
+  opacity: 1;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__icon div svg {
+  opacity: 0.73;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__body {
+  padding: 0;
+  margin: 27px 0 26px 16px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__body__title {
+  margin-bottom: 5px;
+  color: #1c58d9;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__body__description {
+  color: #3d3c40;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 20px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__extraContent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  margin-top: 34px;
+  margin-left: auto;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__extraContent button[class*=" StyledChip"],
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__extraContent button[class^=StyledChip] {
+  margin-right: 24px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-header__chevron {
+  padding: 0;
+  margin: 30px 30px 30px 0;
+  font-size: 24px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content {
+  padding: 16px 24px;
+  border-top: 1px solid rgba(63, 67, 80, 0.06);
+  background-color: rgb(255, 255, 255);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class*=" AccordionItem"],
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class^=AccordionItem] {
+  padding: 16px 0;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class*=" AccordionItem"] h5,
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class^=AccordionItem] h5 {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class*=" AccordionItem"] i,
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class^=AccordionItem] i {
+  margin-left: -5px;
+  font-size: 20px;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class*=" AccordionItem"] i.warning,
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container__content div[class^=AccordionItem] i.warning {
+  color: var(--sys-away-indicator);
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container .ctaButtons {
+  display: flex;
+  justify-content: flex-start;
+  margin: 15px 0 0 0;
+}
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container .ctaButtons a,
+.WorkspaceOptimizationDashboard ul.Accordion li.accordion-card .accordion-card-container .ctaButtons button {
+  max-height: 32px;
+  padding: 5px 20px !important;
+  border-radius: 4px !important;
+  margin-top: 0;
+  margin-right: 10px;
+  font-weight: 600;
+}/*# sourceMappingURL=dashboard.css.map */

@@ -1,0 +1,8 @@
+@media (min-width: 758px) {
+  #restorePostModal .modal-dialog, #restorePostModal .modal-content {
+    width: 832px;
+  }
+  #restorePostModal .modal-content {
+    max-width: 100%;
+  }
+}/*# sourceMappingURL=restore_post_history.css.map */

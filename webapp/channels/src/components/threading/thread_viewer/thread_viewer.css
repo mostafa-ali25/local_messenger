@@ -1,0 +1,34 @@
+.ThreadViewer .post:not(.same--root.same--user) a.post__permalink {
+  position: initial !important;
+  text-align: left !important;
+}
+.ThreadViewer .post-list__dynamic--RHS {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  padding-bottom: 8px;
+  scrollbar-color: var(--center-channel-color-32) rgba(255, 255, 255, 0);
+  scrollbar-width: thin;
+}
+.ThreadViewer .post-list__dynamic--RHS > div[role=list]:nth-child(1) {
+  margin-top: auto;
+}
+.ThreadViewer > div {
+  flex: 1 1 auto;
+}
+.ThreadViewer .channel-archived-warning__container {
+  padding-top: 16px;
+}
+.ThreadViewer .channel-archived-warning__content {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  padding-right: 47.5px;
+  padding-left: 46.5px;
+  margin: 0 auto;
+  line-height: 20px;
+  text-align: center;
+}
+.ThreadViewer .channel-archived-warning__content svg {
+  margin-right: 3.4px;
+}/*# sourceMappingURL=thread_viewer.css.map */

@@ -1,0 +1,50 @@
+.RenewLicenseCard__buttons {
+  display: flex;
+}
+.RenewLicenseCard__text-title {
+  margin-bottom: 5px;
+  color: var(--sys-sidebar-text-active-border);
+  font-family: "Open Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.RenewLicenseCard__text-title.critical {
+  color: var(--sys-error-text);
+}
+.RenewLicenseCard__text-description {
+  margin-bottom: 5px;
+  color: var(--sys-center-channel-color);
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+  line-height: 30px;
+}
+.RenewLicenseCard__text-description.bolder {
+  font-weight: 600;
+}
+.RenewLicenseCard__licensedUsersNum, .RenewLicenseCard__activeUsersNum {
+  display: inline-block;
+}
+.RenewLicenseCard__activeUsersNum {
+  margin-left: 25px;
+}
+.RenewLicenseCard .annnouncementBar__purchaseNow {
+  display: block;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 15px;
+  background: var(--sys-button-bg);
+  color: var(--sys-button-color);
+}
+.RenewLicenseCard .annnouncementBar__purchaseNow span {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 14px;
+}
+.RenewLicenseCard__alertBanner {
+  padding: 12px 20px;
+  border: 1px solid rgba(var(--error-text-color-rgb), 0.16);
+  margin-top: 4px;
+  background: rgba(var(--error-text-color-rgb), 0.08);
+}/*# sourceMappingURL=renew_license_card.css.map */

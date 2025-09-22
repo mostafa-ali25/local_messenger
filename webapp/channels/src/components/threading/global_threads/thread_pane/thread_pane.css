@@ -1,0 +1,61 @@
+.ThreadPane {
+  display: grid;
+  grid-template-areas: "header" "pane";
+  grid-template-rows: 56px 1fr;
+}
+.ThreadPane .Header {
+  display: flex;
+  height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: var(--border-default);
+  grid-area: header;
+  --button-separator-height: 24px;
+}
+.ThreadPane .Header .left {
+  display: flex;
+}
+.ThreadPane .Header .back {
+  display: none;
+  flex-shrink: 0;
+}
+.ThreadPane .Header .FollowButton,
+.ThreadPane .Header h3 .Button {
+  height: 24px;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 16px;
+}
+.ThreadPane .Header h3 {
+  display: inline-grid;
+  align-items: center;
+  margin: 0 10px 0 0;
+  color: rgba(var(--center-channel-color-rgb), 1);
+  grid-template-columns: max-content 1fr;
+}
+.ThreadPane .Header h3 > span {
+  padding-right: 8px;
+  padding-left: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 32px;
+  vertical-align: top;
+}
+.ThreadPane .Header h3 .Button {
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-weight: 400;
+}
+.ThreadPane .Header .MenuWrapper {
+  margin-left: 4px;
+}
+.ThreadPane .Header .MenuWrapper .dropdown-menu {
+  min-width: 250px;
+}
+.ThreadPane .ThreadViewer {
+  overflow: hidden;
+  grid-area: pane;
+}
+.ThreadPane .ThreadViewer .post-right__scroll {
+  padding-top: 0;
+}/*# sourceMappingURL=thread_pane.css.map */

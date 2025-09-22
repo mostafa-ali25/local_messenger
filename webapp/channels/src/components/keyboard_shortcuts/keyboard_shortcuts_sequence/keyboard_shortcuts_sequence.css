@@ -1,0 +1,19 @@
+.shortcut-line span:first-child {
+  margin-right: 5px;
+}
+.shortcut-line .shortcut-key {
+  padding: 2px 5px;
+}
+.shortcut-line .shortcut-key + .shortcut-key {
+  margin-left: 2px;
+}
+
+.tooltip-inner .shortcut-line {
+  margin: 4px 0;
+}
+
+@media (max-height: 800px) {
+  .shortcut-line {
+    margin-top: 14px;
+  }
+}/*# sourceMappingURL=keyboard_shortcuts_sequence.css.map */

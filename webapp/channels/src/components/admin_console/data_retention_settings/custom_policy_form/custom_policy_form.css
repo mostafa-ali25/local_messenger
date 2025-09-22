@@ -1,0 +1,57 @@
+.CustomPolicy__fields {
+  width: 100%;
+}
+@media screen and (min-width: 960px) {
+  .CustomPolicy__fields {
+    width: 50%;
+  }
+}
+.CustomPolicy__fields .DropdownInput .Input.form-control {
+  padding: 6px 12px;
+}
+.CustomPolicy__fields i.icon.icon-infinity.option-icon {
+  vertical-align: middle;
+}
+.CustomPolicy__fields .Input {
+  color: var(--sys-center-channel-color);
+}
+.CustomPolicy__fields .Input_wrapper,
+.CustomPolicy__fields .Input___info {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.CustomPolicy__fields .Input::-moz-placeholder {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.CustomPolicy__fields .Input::placeholder {
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+.CustomPolicy__fields .Input_fieldset {
+  border: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.16);
+}
+.CustomPolicy__fields .Input_fieldset:hover {
+  border-color: rgba(var(--sys-center-channel-color-rgb), 0.48);
+}
+.CustomPolicy__fields .Input_fieldset:focus-within {
+  border-color: var(--sys-button-bg);
+  box-shadow: inset 0 0 0 1px var(--sys-button-bg);
+  color: var(--sys-button-bg);
+}
+.CustomPolicy__fields .Input_fieldset:focus-within .Input_legend {
+  color: var(--sys-button-bg);
+}
+.CustomPolicy__fields .Input_legend {
+  background-color: var(--sys-center-channel-bg);
+  color: rgba(var(--sys-center-channel-color-rgb), 0.75);
+}
+
+.CustomPolicy__error {
+  display: flex;
+  align-items: center;
+  color: var(--sys-error-text);
+  font-size: 12px;
+  line-height: 16px;
+}
+.CustomPolicy__error i {
+  margin-right: 4px;
+  font-size: 14.4px;
+}/*# sourceMappingURL=custom_policy_form.css.map */

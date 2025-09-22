@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback, useState} from 'react';
@@ -25,7 +25,7 @@ export default function NotificationPermissionDesktopDeniedSectionNotice(props: 
     }
 
     const handleInstructionButtonClick = useCallback(() => {
-        window.open('https://mattermost.com/pl/manage-notifications', '_blank', 'noopener,noreferrer');
+        window.open('https://arabot.io/pl/manage-notifications', '_blank', 'noopener,noreferrer');
     }, []);
 
     const title = checkedPermissionDenied ? intl.formatMessage({
@@ -38,10 +38,10 @@ export default function NotificationPermissionDesktopDeniedSectionNotice(props: 
 
     const text = checkedPermissionDenied ? intl.formatMessage({
         id: 'user.settings.notifications.desktopAndMobile.notificationSection.permissionDeniedDesktop.messageDenied',
-        defaultMessage: 'Notifications for this Mattermost server are blocked. To receive notifications, please enable them manually.',
+        defaultMessage: 'Notifications for this Wassl server are blocked. To receive notifications, please enable them manually.',
     }) : intl.formatMessage({
         id: 'user.settings.notifications.desktopAndMobile.notificationSection.permissionDeniedDesktop.message',
-        defaultMessage: "You're missing important message and call notifications from Mattermost. To start receiving them, please enable them manually.",
+        defaultMessage: "You're missing important message and call notifications from Wassl. To start receiving them, please enable them manually.",
     });
 
     return (

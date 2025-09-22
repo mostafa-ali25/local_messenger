@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {
@@ -71,7 +71,7 @@ describe('user utils', () => {
             nickname: 'tester',
             first_name: 'Test',
             last_name: 'UsEr NaMe',
-            position: 'Software Engineer at Mattermost',
+            position: 'Software Engineer at Wassl',
             email: 'test.user_name@example.com',
         });
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -36,7 +36,7 @@ describe('components/start_trial_form_modal/start_trial_form_modal', () => {
                     user1: {
                         id: 'user1',
                         roles: '',
-                        email: 'test@mattermost.com',
+                        email: 'test@arabot.io',
                     },
                 },
             },
@@ -94,7 +94,7 @@ describe('components/start_trial_form_modal/start_trial_form_modal', () => {
                 state,
             );
         });
-        expect(screen.getByDisplayValue('test@mattermost.com')).toBeInTheDocument();
+        expect(screen.getByDisplayValue('test@arabot.io')).toBeInTheDocument();
         expect(trackEvent).toHaveBeenCalled();
     });
 

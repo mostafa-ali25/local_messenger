@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
@@ -215,7 +215,7 @@ describe('Actions.Preferences', () => {
         await store.dispatch(Actions.getMyPreferences());
 
         const newTheme = {
-            type: 'Mattermost Dark',
+            type: 'Wassl Dark',
         } as unknown as Theme;
         nock(Client4.getUsersRoute()).
             put(`/${TestHelper.basicUser!.id}/preferences`).
@@ -239,7 +239,7 @@ describe('Actions.Preferences', () => {
         await store.dispatch(loadMe());
 
         const theme = {
-            type: 'Mattermost Dark',
+            type: 'Wassl Dark',
         };
         const existingPreferences = [
             {

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React, {useCallback} from 'react';
@@ -39,9 +39,9 @@ function AirGappedContactSalesModal() {
                 <div className='contact-sales-link'>
                     <ExternalLink
                         location='air_gapped_contact_sales_modal'
-                        href='https://mattermost.com/contact-sales/'
+                        href='https://arabot.io/contact-sales/'
                     >
-                        {'https://mattermost.com/contact-sales/'}
+                        {'https://arabot.io/contact-sales/'}
                     </ExternalLink>
                 </div>
                 <div className='image'>

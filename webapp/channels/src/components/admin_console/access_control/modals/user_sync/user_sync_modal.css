@@ -1,0 +1,44 @@
+#user-list-modal-dialog .modal-header {
+  padding-bottom: 0px;
+}
+#user-list-modal-dialog .tabs {
+  display: flex;
+  padding: 0 32px;
+  border-bottom: 1px solid var(--center-channel-color-16);
+  margin-bottom: 12px;
+}
+#user-list-modal-dialog .tab-button {
+  padding: 10px 15px;
+  border: none;
+  margin-bottom: -1px;
+  background: none;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  cursor: pointer;
+  font-weight: 600;
+}
+#user-list-modal-dialog .tab-button.active {
+  border-bottom: 2px solid var(--button-bg);
+  color: var(--button-bg);
+}
+#user-list-modal-dialog .tab-button:hover:not(.active) {
+  color: var(--center-channel-color);
+}
+#user-list-modal-dialog .tab-content .filtered-user-list {
+  height: 440px;
+  overflow-y: auto;
+}
+#user-list-modal-dialog .tab-content .no-user-message {
+  display: flex;
+  height: 440px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  text-align: center;
+}
+#user-list-modal-dialog .tab-content .no-user-message .empty-state-svg {
+  margin-bottom: 20px;
+}
+#user-list-modal-dialog .tab-content .no-user-message .primary-message {
+  padding-bottom: 24px;
+}/*# sourceMappingURL=user_sync_modal.css.map */

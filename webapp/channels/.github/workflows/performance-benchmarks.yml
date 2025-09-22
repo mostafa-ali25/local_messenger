@@ -37,16 +37,16 @@ jobs:
         working-directory: e2e/cypress
         run: |
           if [[ "${{ github.event.pull_request.head.sha }}" != "" ]]; then
-            echo "Using server build from pr-builds.mattermost.com"
-            curl https://pr-builds.mattermost.com/mattermost-webapp/commit/${{ github.event.pull_request.head.sha }}/mattermost-enterprise-linux-amd64.tar.gz > mattermost.tar.gz
+            echo "Using server build from pr-builds.arabot.io"
+            curl https://pr-builds.arabot.io/mattermost-webapp/commit/${{ github.event.pull_request.head.sha }}/mattermost-enterprise-linux-amd64.tar.gz > mattermost.tar.gz
 
             tar xf mattermost.tar.gz
           else
-            echo "Using server build from releases.mattermost.com with web app build from pr-builds.mattermost.com"
+            echo "Using server build from releases.arabot.io with web app build from pr-builds.arabot.io"
 
             # Note that the server commit might not be the latest if we merge server and web app branches at the same time
-            curl https://s3.amazonaws.com/releases.mattermost.com/gitlab/bundle/${{ github.ref_name }}/mattermost-enterprise-linux-amd64.tar.gz > mattermost-server.tar.gz
-            curl https://pr-builds.mattermost.com/mattermost-webapp/commit/${{ github.sha }}/mattermost-webapp.tar.gz > mattermost-webapp.tar.gz
+            curl https://s3.amazonaws.com/releases.arabot.io/gitlab/bundle/${{ github.ref_name }}/mattermost-enterprise-linux-amd64.tar.gz > mattermost-server.tar.gz
+            curl https://pr-builds.arabot.io/mattermost-webapp/commit/${{ github.sha }}/mattermost-webapp.tar.gz > mattermost-webapp.tar.gz
 
             # Unzip the server, replace the web app, and re-add product files
             tar xf mattermost-server.tar.gz
@@ -77,11 +77,11 @@ jobs:
           name: Cypress logs
           path: e2e/cypress/tests/integration/performance/logs/
           retention-days: 3
-      - name: Upload Mattermost logs
+      - name: Upload Wassl logs
         if: ${{ always() }}
         uses: actions/upload-artifact@4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1 # v4.6.1
         with:
-          name: Mattermost logs
+          name: Wassl logs
           path: e2e/cypress/mattermost/logs/mattermost.log
           retention-days: 3
       - name: Upload screenshots

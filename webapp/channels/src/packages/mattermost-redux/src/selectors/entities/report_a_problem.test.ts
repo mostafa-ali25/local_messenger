@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {GlobalState} from '@mattermost/types/store';
@@ -94,7 +94,7 @@ describe('getReportAProblemLink', () => {
             },
         } as unknown as GlobalState;
 
-        expect(getReportAProblemLink(state)).toContain('https://mattermost.com/pl/report_a_problem_licensed');
+        expect(getReportAProblemLink(state)).toContain('https://arabot.io/pl/report_a_problem_licensed');
     });
 
     it('should return the default value if unlicensed', () => {
@@ -113,7 +113,7 @@ describe('getReportAProblemLink', () => {
             },
         } as unknown as GlobalState;
 
-        expect(getReportAProblemLink(state)).toContain('https://mattermost.com/pl/report_a_problem_unlicensed');
+        expect(getReportAProblemLink(state)).toContain('https://arabot.io/pl/report_a_problem_unlicensed');
     });
 });
 

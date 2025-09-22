@@ -1,0 +1,16 @@
+.GenericModal.CollapsedReplyThreadsModal {
+  width: 692px;
+}
+.GenericModal.CollapsedReplyThreadsModal .CollapsedReplyThreadsModal__img {
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  margin-top: 22px;
+}
+
+.modal .GenericModal.CollapsedReplyThreadsModal.modal-dialog {
+  height: unset;
+  margin-top: calc(50vh - 307px);
+}
+.modal .GenericModal.CollapsedReplyThreadsModal .modal-footer {
+  position: relative;
+}/*# sourceMappingURL=collapsed_reply_threads_modal.css.map */

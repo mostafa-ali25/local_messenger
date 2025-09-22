@@ -1,0 +1,15 @@
+.MemberListGroup .DataGrid {
+  display: flex;
+  width: 100%;
+  height: calc(90vh - 120px);
+  flex-direction: column;
+  padding: 0;
+}
+.MemberListGroup .DataGrid .DataGrid_rows {
+  height: 1px;
+  flex-grow: 500;
+  overflow-y: scroll;
+}
+.MemberListGroup .DataGrid .DataGrid_empty {
+  margin: auto;
+}/*# sourceMappingURL=member_list_group.css.map */

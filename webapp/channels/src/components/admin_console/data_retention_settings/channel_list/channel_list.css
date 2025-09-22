@@ -1,0 +1,14 @@
+.PolicyChannelsList .ChannelList__nameColumn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.PolicyChannelsList .ChannelList__nameColumn span.channel-icon {
+  margin: 3px 8px 0 0;
+}
+.PolicyChannelsList .Filter_content.Filter__show {
+  width: 320px;
+}
+.PolicyChannelsList .FilterList {
+  width: auto;
+}/*# sourceMappingURL=channel_list.css.map */

@@ -1,0 +1,52 @@
+.SwitchToYearlyPlanConfirmModal .modal-header {
+  border-bottom: none !important;
+  background: none !important;
+}
+.SwitchToYearlyPlanConfirmModal .modal-header button.close span {
+  color: rgba(63, 67, 80, 0.75) !important;
+}
+.SwitchToYearlyPlanConfirmModal .modal-body {
+  padding-top: 0 !important;
+}
+.SwitchToYearlyPlanConfirmModal .content-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.SwitchToYearlyPlanConfirmModal .content-body .alert-svg {
+  margin-top: -20px;
+  margin-bottom: -47px;
+}
+.SwitchToYearlyPlanConfirmModal .content-body .title {
+  margin: 10px 0;
+  color: var(--sys-denim-center-channel-text);
+  font-family: Metropolis;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.SwitchToYearlyPlanConfirmModal .content-body .subtitle {
+  width: 90%;
+  color: var(--sys-denim-center-channel-text);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 20px;
+  text-align: center;
+}
+.SwitchToYearlyPlanConfirmModal .content-body .sales-info {
+  margin: 10px 0;
+  color: var(--sys-denim-center-channel-text);
+}
+.SwitchToYearlyPlanConfirmModal .content-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.SwitchToYearlyPlanConfirmModal .modal-footer {
+  display: flex;
+  justify-content: center;
+  padding: 32px 32px 48px 32px;
+}/*# sourceMappingURL=switch_to_yearly_plan_confirm_modal.css.map */

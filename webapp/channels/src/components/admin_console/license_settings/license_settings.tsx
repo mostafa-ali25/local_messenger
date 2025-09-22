@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -265,13 +265,13 @@ export default class LicenseSettings extends React.PureComponent<Props, State> {
         );
     };
 
-    termsAndPolicy = (
-        <div className='terms-and-policy'>
-            {'See also '}
-            {this.createLink(AboutLinks.TERMS_OF_SERVICE, 'Enterprise Edition Terms of Use')}
-            {' and '}
-            {this.createLink(AboutLinks.PRIVACY_POLICY, 'Privacy Policy')}
-        </div>
+    termsAndPolicy = (<></> 
+        // <div className='terms-and-policy'>
+        //     {'See also '}
+        //     {this.createLink(AboutLinks.TERMS_OF_SERVICE, 'Enterprise Edition Terms of Use')}
+        //     {' and '}
+        //     {this.createLink(AboutLinks.PRIVACY_POLICY, 'Privacy Policy')}
+        // </div>
     );
 
     comparePlans = (
@@ -334,7 +334,7 @@ export default class LicenseSettings extends React.PureComponent<Props, State> {
             );
         } else {
             // Note: DO NOT LOCALISE THESE STRINGS. Legally we can not since the license is in English.
-            // This is Mattermost Starter (Already downloaded the binary but no license has been set, or ended the trial period)
+            // This is Wassl Starter (Already downloaded the binary but no license has been set, or ended the trial period)
             leftPanel = (
                 <StarterLeftPanel
                     openEELicenseModal={this.openEELicenseModal}

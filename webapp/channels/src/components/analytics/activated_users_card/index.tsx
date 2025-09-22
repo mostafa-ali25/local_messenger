@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -34,7 +34,7 @@ const ActivatedUserCard = ({activatedUsers, seatsPurchased, isCloud}: ActivatedU
 
     return (
         <StatisticCount
-            title={<Title/>}
+            title={'Total Activated Users'} //{<Title/>}
             icon='fa-users'
             status={activeUserStatus}
             count={activatedUsers}

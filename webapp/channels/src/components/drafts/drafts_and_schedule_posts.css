@@ -1,0 +1,79 @@
+.Drafts {
+  display: grid;
+  background: rgba(var(--center-channel-color-rgb), 0.04);
+  grid-template-areas: "header" "list";
+  grid-template-columns: var(--list);
+  grid-template-rows: 56px 1fr;
+}
+.Drafts__header {
+  border-bottom: var(--border-default);
+  grid-area: header;
+}
+.Drafts .channel-header__icon,
+.Drafts .search__form {
+  margin-top: 1px;
+}
+.Drafts__main {
+  position: absolute;
+  top: 56px;
+  display: flex;
+  overflow: auto;
+  width: 100%;
+  height: calc(100% - 56px);
+  flex-flow: column nowrap;
+}
+.Drafts .no-results__wrapper > svg {
+  margin-bottom: 20px;
+}
+.Drafts #draft_tabs {
+  grid-area: list;
+}
+.Drafts #draft_tabs .nav.nav-tabs .drafts_tab .badge {
+  position: relative;
+  top: -2px;
+  display: inline-block;
+  height: 14px;
+  margin-left: 6px;
+  background: rgba(var(--center-channel-color-rgb), 0.2);
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 11px;
+}
+.Drafts #draft_tabs .nav.nav-tabs .drafts_tab.active .badge {
+  background: rgba(var(--button-bg-rgb), 0.08);
+  color: var(--button-bg);
+}
+.Drafts #draft_tabs .tab-content {
+  height: 100%;
+}
+.Drafts #draft_tabs .tab-content div[role=tabpanel] {
+  position: relative;
+  height: 100%;
+}
+.Drafts #draft_tabs .tab-content .DraftList.Drafts__main {
+  top: 0;
+  height: 100%;
+}
+.Drafts span.MuiBadge-badge {
+  position: relative;
+  top: -2px;
+}
+.Drafts .virtualizedVariableListRowWrapper {
+  padding: 0 24px 16px 24px;
+}
+.Drafts .virtualizedVariableListRowWrapper.firstRow {
+  padding-top: 24px;
+}
+@media screen and (max-width: 768px) {
+  .Drafts {
+    grid-template-rows: 0 1fr;
+  }
+  .Drafts > .Header {
+    display: none;
+  }
+  .Drafts .Header {
+    border-top: var(--border-default);
+  }
+}
+.Drafts .Panel .post--editing__wrapper {
+  margin: 16px;
+}/*# sourceMappingURL=drafts_and_schedule_posts.css.map */

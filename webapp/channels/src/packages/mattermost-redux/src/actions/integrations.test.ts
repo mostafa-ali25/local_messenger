@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import nock from 'nock';
@@ -737,7 +737,7 @@ describe('Actions.Integrations', () => {
             reply(200, {errors: {name: 'some error'}});
 
         const submit: DialogSubmission = {
-            url: 'https://mattermost.com',
+            url: 'https://arabot.io',
             callback_id: '123',
             state: '123',
             channel_id: TestHelper.generateId(),

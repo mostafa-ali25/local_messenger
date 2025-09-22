@@ -1,0 +1,17 @@
+.AdminChannelDetails .channel-team {
+  margin-top: 12px;
+}
+.AdminChannelDetails .channel-organizations {
+  margin-top: 12px;
+}
+.AdminChannelDetails .channel-organizations .shared-channel-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+  color: rgba(61, 60, 64, 0.64);
+  font-size: 16px;
+  line-height: 16px;
+}
+.AdminChannelDetails .channel-organizations .shared-channel-icon::before {
+  margin: 0;
+}/*# sourceMappingURL=channel_profile.css.map */

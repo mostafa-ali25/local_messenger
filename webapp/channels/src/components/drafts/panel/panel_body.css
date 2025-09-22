@@ -1,0 +1,23 @@
+.DraftPanelBody {
+  display: flex;
+  padding: 16px;
+}
+.DraftPanelBody__right {
+  flex: 1;
+}
+.DraftPanelBody__right .priorityLabelsContainer {
+  padding: 0 0 0 8px;
+}
+.DraftPanelBody.post:hover {
+  background-color: var(--center-channel-bg);
+}
+.DraftPanelBody .file-preview__container {
+  height: auto;
+  flex-wrap: wrap;
+  padding-top: 3px;
+  margin: 0 -5px;
+}
+.DraftPanelBody .file-preview__container .file-preview.post-image__column {
+  margin: 1px 5px 5px;
+  cursor: pointer;
+}/*# sourceMappingURL=panel_body.css.map */

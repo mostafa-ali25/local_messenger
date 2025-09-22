@@ -1,0 +1,29 @@
+.console__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content,
+.app__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content {
+  max-width: 512px;
+  margin: 0 auto;
+}
+.console__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-footer,
+.app__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-footer {
+  padding-top: 32px;
+  padding-bottom: 48px;
+  text-align: center;
+}
+.console__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header,
+.app__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header {
+  padding-top: 48px;
+}
+.console__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header .GenericModal__header,
+.app__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header .GenericModal__header {
+  margin: 0 auto;
+}
+@media screen and (max-width: 640px) {
+  .console__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header,
+  .app__body .modal .GenericModal.GenericModal__compassDesign.mark-all-threads-as-read .modal-content .modal-header {
+    box-shadow: none;
+  }
+}
+
+.mark_all_threads_as_read_modal__body {
+  text-align: center;
+}/*# sourceMappingURL=mark_all_threads_as_read_modal.css.map */

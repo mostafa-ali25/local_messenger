@@ -1,0 +1,22 @@
+.userSettingDesktopHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.userSettingDesktopHeader .userSettingDesktopHeaderInfo {
+  margin-top: -20px;
+}
+.userSettingDesktopHeader .userSettingDesktopHeaderInfo span .btn {
+  height: unset;
+}
+.userSettingDesktopHeader .userSettingDesktopHeaderInfo a {
+  font-size: 12px;
+}
+.userSettingDesktopHeader .userSettingDesktopHeaderInfo svg.circular-border {
+  width: 18px;
+  height: 18px;
+  padding: 2px;
+  border-radius: 50%;
+  background: rgba(var(--button-bg-rgb), 0.12);
+  text-align: center;
+}/*# sourceMappingURL=setting_desktop_header.css.map */

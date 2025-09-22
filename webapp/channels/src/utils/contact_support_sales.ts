@@ -1,11 +1,11 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {Buffer} from 'buffer';
 
 import {LicenseLinks} from './constants';
 
-const baseZendeskFormURL = 'https://support.mattermost.com/hc/en-us/requests/new';
+const baseZendeskFormURL = 'https://support.arabot.io/hc/en-us/requests/new';
 
 export enum ZendeskSupportForm {
     SELF_HOSTED_SUPPORT_FORM = '11184911962004',

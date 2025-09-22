@@ -1,0 +1,10 @@
+.search-shortcut {
+  display: inline-block;
+  margin: 0 4px;
+}
+.search-shortcut .shortcut-key {
+  margin-right: 4px;
+}
+.search-shortcut .shortcut-key:last-child {
+  margin-right: 0;
+}/*# sourceMappingURL=search_shortcut.css.map */

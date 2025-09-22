@@ -1,0 +1,37 @@
+.CircularChart .circular-chart {
+  display: block;
+  margin: 5px auto;
+}
+.CircularChart .circular-chart.warning .circle {
+  stroke: var(--away-indicator);
+}
+.CircularChart .circular-chart.success .circle {
+  stroke: var(--online-indicator);
+}
+.CircularChart .circular-chart.info .circle {
+  stroke: var(--sidebar-text-active-border);
+}
+.CircularChart .circular-chart.error .circle {
+  stroke: var(--error-text);
+}
+.CircularChart .circular-chart .circle-bg {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 4.2;
+}
+.CircularChart .circular-chart .circle {
+  animation: progress 1s ease-out forwards;
+  fill: none;
+  stroke-width: 3.2;
+}
+@keyframes progress {
+  0% {
+    stroke-dasharray: 0 100;
+  }
+}
+.CircularChart .percentageOrNumber {
+  fill: var(--sys-center-channel-color);
+  font-family: sans-serif;
+  font-size: 0.5em;
+  text-anchor: middle;
+}/*# sourceMappingURL=circular_chart.css.map */

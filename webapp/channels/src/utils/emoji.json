@@ -57787,12 +57787,12 @@
         ]
     },
     {
-        "id": "mattermost",
-        "name": "Mattermost",
+        "id": "Wassl",
+        "name": "Wassl",
         "unified": "",
-        "short_name": "mattermost",
+        "short_name": "Wassl",
         "short_names": [
-            "mattermost"
+            "Wassl"
         ],
         "category": "custom"
     }

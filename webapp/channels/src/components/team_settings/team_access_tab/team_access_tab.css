@@ -1,0 +1,26 @@
+.modal-access-tab-content .divider-light {
+  margin: 24px 0;
+}
+.modal-access-tab-content .mm-modal-generic-section-item__content {
+  margin-top: 24px;
+}
+.modal-access-tab-content #allowedDomains {
+  margin-top: 16px;
+}
+.modal-access-tab-content .access-invite-section {
+  gap: 0;
+}
+.modal-access-tab-content .access-invite-section #teamInviteContainer {
+  display: flex;
+  align-items: center;
+}
+.modal-access-tab-content .access-invite-section #teamInviteContainer .Input_container {
+  margin-right: 8px;
+}
+.modal-access-tab-content .access-invite-section #teamInviteContainer .Input_container #teamInviteId {
+  background-color: unset;
+}
+
+.modal-header {
+  background-color: var(--center-channel-bg);
+}/*# sourceMappingURL=team_access_tab.css.map */

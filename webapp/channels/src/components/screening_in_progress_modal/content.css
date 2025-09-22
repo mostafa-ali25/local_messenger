@@ -1,0 +1,31 @@
+.ScreeningInProgressModal__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  text-align: center;
+}
+.ScreeningInProgressModal__illustration {
+  display: flex;
+  overflow: hidden;
+  width: 350px;
+  height: 230px;
+  align-items: center;
+  justify-content: center;
+}
+.ScreeningInProgressModal__title {
+  padding-top: 30px;
+  color: var(--center-channel-text);
+}
+.ScreeningInProgressModal__title span {
+  font-size: 22px;
+  font-weight: bold;
+}
+.ScreeningInProgressModal__description {
+  padding: 8px 0;
+  color: var(--center-channel-text);
+}
+.ScreeningInProgressModal__close {
+  margin-right: 0;
+}/*# sourceMappingURL=content.css.map */

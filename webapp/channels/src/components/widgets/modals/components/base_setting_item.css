@@ -1,0 +1,163 @@
+.mm-modal-generic-section-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mm-modal-generic-section-item__title {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0 0 8px;
+  color: var(--center-channel-color);
+  font-family: "Open Sans", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
+}
+.mm-modal-generic-section-item__description {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  color: rgba(var(--center-channel-color-rgb), 0.64);
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+.mm-modal-generic-section-item__error {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 12px 0 0 0;
+  color: var(--error-text);
+  font-family: "Open Sans", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+}
+.mm-modal-generic-section-item__error svg {
+  flex-shrink: 0;
+  margin-right: 6px;
+}
+.mm-modal-generic-section-item__content {
+  display: flex;
+  flex-direction: column;
+}
+.mm-modal-generic-section-item__content.inline {
+  flex-direction: row;
+  gap: 24px;
+}
+.mm-modal-generic-section-item__fieldset-checkbox-ctr {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 5px;
+  gap: 8px;
+}
+.mm-modal-generic-section-item__fieldset-checkbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 0;
+  cursor: pointer;
+  font-size: 14px;
+  gap: 8px;
+  line-height: 20px;
+}
+.mm-modal-generic-section-item__fieldset-checkbox span {
+  font-weight: 400;
+}
+.mm-modal-generic-section-item__fieldset-radio {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.mm-modal-generic-section-item__label-radio {
+  display: flex;
+  width: -moz-fit-content;
+  width: fit-content;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 400;
+  gap: 8px;
+  line-height: 20px;
+}
+.mm-modal-generic-section-item__fieldset-react-select {
+  max-width: 240px;
+  flex-grow: 1;
+}
+.mm-modal-generic-section-item__input-checkbox {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+.mm-modal-generic-section-item input[type=checkbox] {
+  display: grid;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.24);
+  border-radius: 3px;
+  margin: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+       appearance: none;
+  background-color: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.24);
+  cursor: pointer;
+  font: inherit;
+  place-content: center;
+  transition: background-color 200ms ease-out;
+}
+.mm-modal-generic-section-item input[type=checkbox]::before {
+  width: 10px;
+  height: 10px;
+  background: var(--button-color);
+  clip-path: polygon(0% 57%, 32% 88%, 100% 20%, 88% 8%, 32% 64%, 12% 45%);
+  content: "";
+  transform: scale(0);
+  transform-origin: center center;
+  transition: 200ms transform ease-in-out;
+}
+.mm-modal-generic-section-item input[type=checkbox]:checked::before {
+  transform: scale(1);
+}
+.mm-modal-generic-section-item input[type=checkbox]:checked {
+  border-color: var(--button-bg);
+  background: var(--button-bg);
+}
+.mm-modal-generic-section-item input[type=radio] {
+  display: grid;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.24);
+  border-radius: 50%;
+  margin: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+       appearance: none;
+  background-color: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.24);
+  cursor: pointer;
+  font: inherit;
+  place-content: center;
+}
+.mm-modal-generic-section-item input[type=radio]::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--button-bg);
+  content: "";
+  transform: scale(0);
+  transform-origin: center center;
+  transition: 200ms transform ease-in-out;
+}
+.mm-modal-generic-section-item input[type=radio]:checked::before {
+  transform: scale(1);
+}
+.mm-modal-generic-section-item input[type=radio]:checked {
+  border-color: var(--button-bg);
+}/*# sourceMappingURL=base_setting_item.css.map */

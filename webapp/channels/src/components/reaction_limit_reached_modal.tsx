@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -18,7 +18,7 @@ export default function ReactionLimitReachedModal(props: {isAdmin: boolean; onEx
                 link: (msg: React.ReactNode) => (
                     <ExternalLink
                         location='reaction_limit_reached_modal'
-                        href='https://mattermost.com/pl/configure-unique-emoji-reaction-limit'
+                        href='https://arabot.io/pl/configure-unique-emoji-reaction-limit'
                     >
                         {msg}
                     </ExternalLink>

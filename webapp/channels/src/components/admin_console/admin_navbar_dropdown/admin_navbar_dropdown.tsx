@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -80,7 +80,7 @@ class AdminNavbarDropdown extends React.PureComponent<Props> {
         let commercialSupport = (
             <Menu.ItemExternalLink
                 onClick={() => trackEvent('admin', 'click_administrators_support')}
-                url='https://mattermost.com/support/'
+                url='https://arabot.io/support/'
                 text={formatMessage({id: 'admin.nav.commercialSupport', defaultMessage: 'Commercial Support'})}
             />
         );
@@ -95,9 +95,9 @@ class AdminNavbarDropdown extends React.PureComponent<Props> {
             );
         }
 
-        let adminGuideLink = 'https://docs.mattermost.com/guides/administration.html';
+        let adminGuideLink = 'https://docs.arabot.io/guides/administration.html';
         if (isCloud) {
-            adminGuideLink = 'https://docs.mattermost.com/guides/administration.html#cloud-workspace-management';
+            adminGuideLink = 'https://docs.arabot.io/guides/administration.html#cloud-workspace-management';
         }
 
         return (
@@ -114,7 +114,7 @@ class AdminNavbarDropdown extends React.PureComponent<Props> {
                     />
                     <Menu.ItemExternalLink
                         onClick={() => trackEvent('admin', 'click_administrators_forum')}
-                        url={'https://forum.mattermost.com/t/how-to-use-the-troubleshooting-forum/150'}
+                        url={'https://forum.arabot.io/t/how-to-use-the-troubleshooting-forum/150'}
                         text={formatMessage({id: 'admin.nav.troubleshootingForum', defaultMessage: 'Troubleshooting Forum'})}
                     />
                     {commercialSupport}
@@ -122,7 +122,7 @@ class AdminNavbarDropdown extends React.PureComponent<Props> {
                         onClick={() => trackEvent('admin', 'click_administrators_about')}
                         modalId={ModalIdentifiers.ABOUT}
                         dialogType={AboutBuildModal}
-                        text={formatMessage({id: 'navbar_dropdown.about', defaultMessage: 'About {appTitle}'}, {appTitle: siteName || 'Mattermost'})}
+                        text={formatMessage({id: 'navbar_dropdown.about', defaultMessage: 'About {appTitle}'}, {appTitle: siteName || 'Wassl'})}
                     />
                 </Menu.Group>
                 <Menu.Group>

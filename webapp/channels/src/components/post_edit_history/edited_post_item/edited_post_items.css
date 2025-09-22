@@ -1,0 +1,23 @@
+.edit-post-history__container .edit-post-history__icon__button.toggleCollapseButton {
+  border: none;
+  background: none;
+  pointer-events: none;
+}
+.edit-post-history__container .edit-post-history__icon__button.restore-icon {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 4px;
+  background: none;
+}
+.edit-post-history__container .edit-post-history__icon__button.restore-icon:hover {
+  background-color: rgba(var(--center-channel-color-rgb), 0.08);
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+}
+.edit-post-history__container .edit-post-history__icon__button.restore-icon i.icon.icon-restore {
+  width: 16px;
+  height: 16px;
+}
+.edit-post-history__container .post-image__columns .post-image__column, .edit-post-history__container .post-image__columns .post-image__thumbnail {
+  cursor: default;
+}/*# sourceMappingURL=edited_post_items.css.map */

@@ -1,0 +1,28 @@
+.ChannelsList .DataGrid .DataGrid_row {
+  min-height: 40px;
+  padding-left: 16px;
+  cursor: pointer;
+}
+.ChannelsList .DataGrid .DataGrid_cell .TeamList_editRow {
+  padding-right: 20px;
+}
+.ChannelsList .DataGrid .DataGrid_cell .TeamList_channelDisplayName {
+  color: #333;
+  font-weight: 600;
+  opacity: 0.8;
+}
+.ChannelsList .DataGrid .DataGrid_cell .channel-icon {
+  display: inline-flex;
+  width: 16px;
+  justify-content: center;
+  margin-right: 10px;
+  font-size: 120%;
+  opacity: 0.8;
+}
+.ChannelsList .DataGrid .DataGrid_cell .shared-channel-icon {
+  color: black;
+}
+.ChannelsList .DataGrid .DataGrid_cell .row-content {
+  display: flex;
+  align-items: center;
+}/*# sourceMappingURL=channel_list.css.map */

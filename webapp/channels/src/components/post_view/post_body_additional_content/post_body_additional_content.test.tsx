@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import {shallow} from 'enzyme';
@@ -374,7 +374,7 @@ describe('PostBodyAdditionalContent', () => {
     });
 
     describe('with a permalinklink', () => {
-        const permalinkUrl = 'https://community.mattermost.com/core/pl/123456789';
+        const permalinkUrl = 'https://community.arabot.io/core/pl/123456789';
 
         const permalinkBaseProps = {
             ...baseProps,

@@ -1,0 +1,8 @@
+.ConfirmModal__footer {
+  display: flex;
+  justify-content: end;
+  padding: 32px 0;
+}
+.ConfirmModal__footer .checkbox {
+  margin-right: auto;
+}/*# sourceMappingURL=confirm_modal.css.map */

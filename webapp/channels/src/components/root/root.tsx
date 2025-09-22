@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import classNames from 'classnames';
@@ -245,7 +245,7 @@ export default class Root extends React.PureComponent<Props, State> {
         }
 
         // Disable for Rainforest tests
-        if (window.location.hostname?.endsWith('.test.mattermost.com')) {
+        if (window.location.hostname?.endsWith('.test.arabot.io')) {
             return;
         }
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {Emoji, SystemEmoji} from '@mattermost/types/emojis';
@@ -14,7 +14,7 @@ export function isSystemEmoji(emoji: Emoji): emoji is SystemEmoji {
 }
 
 export function getEmojiImageUrl(emoji: Emoji): string {
-    // If its the mattermost custom emoji
+    // If its the wassl custom emoji
     if (!isSystemEmoji(emoji) && emoji.id === 'mattermost') {
         return Client4.getSystemEmojiImageUrl('mattermost');
     }

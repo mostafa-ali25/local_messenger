@@ -1,0 +1,34 @@
+.AccessControlPolicyChannelsList .Filter_content.Filter__show {
+  width: 320px;
+}
+.AccessControlPolicyChannelsList .FilterList {
+  width: auto;
+}
+.AccessControlPolicyChannelsList .ChannelList__nameColumn {
+  display: inline-flex;
+  align-items: center;
+}
+.AccessControlPolicyChannelsList .ChannelList__nameColumn span.channel-icon {
+  margin-right: 8px;
+}
+.AccessControlPolicyChannelsList .DataGrid {
+  padding: 0;
+  background-color: rgba(var(--sys-white-rgb), 0.04);
+}
+.AccessControlPolicyChannelsList .DataGrid_search {
+  border-bottom: none;
+}
+.AccessControlPolicyChannelsList .DataGrid_searchBar {
+  margin-left: 0;
+}
+.AccessControlPolicyChannelsList .DataGrid .DataGrid_rows .DataGrid_row {
+  display: flex;
+  min-height: 40px;
+  border-left: none;
+  background-color: rgba(var(--sys-white-rgb), 0.04);
+  cursor: pointer;
+}
+.AccessControlPolicyChannelsList .DataGrid .DataGrid_rows .DataGrid_row:hover {
+  border-left: none;
+  background-color: rgba(0, 0, 0, 0.05);
+}/*# sourceMappingURL=channel_list.css.map */

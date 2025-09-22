@@ -1,0 +1,39 @@
+.file_preview_modal_main_nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.file_preview_modal_main_nav__next, .file_preview_modal_main_nav__prev {
+  display: flex;
+  overflow: hidden;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: unset;
+  border-radius: 4px;
+  margin-left: 12px;
+  background: transparent;
+  font-weight: 600;
+}
+.file_preview_modal_main_nav__next:hover, .file_preview_modal_main_nav__prev:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.file_preview_modal_main_nav__next.active, .file_preview_modal_main_nav__prev.active {
+  background: rgba(255, 255, 255, 0.16);
+}
+.file_preview_modal_main_nav__next i, .file_preview_modal_main_nav__prev i {
+  font-size: 2.4rem;
+}
+.file_preview_modal_main_nav__prev {
+  margin-right: 12px;
+  margin-left: unset;
+}
+@media screen and (max-width: 768px) {
+  .file_preview_modal_main_nav {
+    width: 100%;
+    margin-left: -24px;
+  }
+}/*# sourceMappingURL=file_preview_modal_main_nav.css.map */

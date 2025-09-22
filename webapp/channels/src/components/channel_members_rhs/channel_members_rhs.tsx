@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import debounce from 'lodash/debounce';
@@ -286,7 +286,7 @@ export default function ChannelMembersRHS({
                         }, {
                             link: (msg: React.ReactNode) => (
                                 <ExternalLink
-                                    href='https://docs.mattermost.com/welcome/about-user-roles.html#channel-admin'
+                                    href='https://docs.arabot.io/welcome/about-user-roles.html#channel-admin'
                                     location='channel_members_rhs'
                                 >
                                     {msg}

@@ -1,0 +1,86 @@
+.FileSearchResultItem {
+  display: flex;
+  overflow: hidden;
+  max-width: 600px;
+  flex-direction: row;
+  flex-grow: 1;
+  align-items: center;
+  padding: 11px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  margin: 0 14px 8px 14px;
+  background: transparent;
+  color: var(--center-channel-color);
+  cursor: pointer;
+  transition: box-shadow 0.15s ease;
+}
+.FileSearchResultItem .Menu__content {
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  background-color: var(--center-channel-bg);
+}
+.FileSearchResultItem:hover, .FileSearchResultItem:focus-within, .FileSearchResultItem.keep-open {
+  overflow: visible;
+  box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.1), 0 2px 3px 0 rgba(0, 0, 0, 0.1);
+}
+.FileSearchResultItem:hover .action-icon, .FileSearchResultItem:focus-within .action-icon, .FileSearchResultItem.keep-open .action-icon {
+  display: flex;
+  opacity: 1;
+}
+.FileSearchResultItem:hover .MenuWrapper, .FileSearchResultItem:focus-within .MenuWrapper, .FileSearchResultItem.keep-open .MenuWrapper {
+  display: block;
+  opacity: 1;
+}
+.FileSearchResultItem:hover .fileData, .FileSearchResultItem:focus-within .fileData, .FileSearchResultItem.keep-open .fileData {
+  overflow: hidden;
+}
+.FileSearchResultItem .file-icon {
+  width: 4rem;
+  min-width: 4rem;
+  height: 4rem;
+}
+.FileSearchResultItem .fileData {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 0 11px;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.FileSearchResultItem .fileData .fileDataName {
+  overflow: hidden;
+  margin-bottom: 3px;
+  text-align: left;
+  text-overflow: ellipsis;
+}
+.FileSearchResultItem .fileData .fileMetadata {
+  display: flex;
+  flex-direction: row;
+  font-weight: 400;
+  gap: 8px;
+}
+.FileSearchResultItem .fileData .fileMetadata > :not(.Tag) {
+  opacity: 0.73;
+}
+.FileSearchResultItem .fileData .fileMetadata .Tag {
+  max-width: 100px;
+}
+.FileSearchResultItem .post-image {
+  min-width: 4rem;
+}
+.FileSearchResultItem .action-icon {
+  display: none;
+  margin-left: 2px;
+}
+.FileSearchResultItem .action-icon.download-icon {
+  margin-right: 2px;
+}
+.FileSearchResultItem .action-icon svg {
+  display: flex;
+}
+.FileSearchResultItem .MenuWrapper {
+  display: flex;
+  opacity: 0;
+}/*# sourceMappingURL=file_search_result_item.css.map */

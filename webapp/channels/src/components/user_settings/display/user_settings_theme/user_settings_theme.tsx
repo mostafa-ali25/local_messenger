@@ -1,21 +1,21 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
-import type {RefObject} from 'react';
-import {FormattedMessage} from 'react-intl';
+import type { RefObject } from 'react';
+import { FormattedMessage } from 'react-intl';
 
-import type {Theme} from 'mattermost-redux/selectors/entities/preferences';
+import type { Theme } from 'mattermost-redux/selectors/entities/preferences';
 
 import ExternalLink from 'components/external_link';
 import SettingItemMax from 'components/setting_item_max';
 import SettingItemMin from 'components/setting_item_min';
 import type SettingItemMinComponent from 'components/setting_item_min';
 
-import {Constants} from 'utils/constants';
-import {applyTheme} from 'utils/utils';
+import { Constants } from 'utils/constants';
+import { applyTheme } from 'utils/utils';
 
-import type {ModalData} from 'types/actions';
+import type { ModalData } from 'types/actions';
 
 import CustomThemeChooser from './custom_theme_chooser/custom_theme_chooser';
 import PremadeThemeChooser from './premade_theme_chooser';
@@ -78,7 +78,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
     }
 
     getStateFromProps(props = this.props): State {
-        const theme = {...props.theme};
+        const theme = { ...props.theme };
         if (!theme.codeTheme) {
             theme.codeTheme = Constants.DEFAULT_CODE_THEME;
         }
@@ -100,7 +100,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
     submitTheme = async (): Promise<void> => {
         const teamId = this.state.applyToAllTeams ? '' : this.props.currentTeamId;
 
-        this.setState({isSaving: true});
+        this.setState({ isSaving: true });
 
         await this.props.actions.saveTheme(teamId, this.state.theme);
 
@@ -111,7 +111,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
         this.props.setRequireConfirm?.(false);
         this.originalTheme = Object.assign({}, this.state.theme);
         this.props.updateSection('');
-        this.setState({isSaving: false});
+        this.setState({ isSaving: false });
     };
 
     updateTheme = (theme: Theme): void => {
@@ -129,11 +129,11 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
 
         this.props.setRequireConfirm?.(themeChanged);
 
-        this.setState({theme});
+        this.setState({ theme });
         applyTheme(theme);
     };
 
-    updateType = (type: string): void => this.setState({type});
+    updateType = (type: string): void => this.setState({ type });
 
     resetFields = (): void => {
         const state = this.getStateFromProps();
@@ -169,7 +169,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
         } else {
             premade = (
                 <div key='premadeThemeChooser'>
-                    <br/>
+                    <br />
                     <PremadeThemeChooser
                         theme={this.state.theme}
                         updateTheme={this.updateTheme}
@@ -225,10 +225,10 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
 
                 inputs.push(
                     <div key='otherThemes'>
-                        <br/>
+                        <br />
                         <ExternalLink
                             id='otherThemes'
-                            href='http://docs.mattermost.com/help/settings/theme-colors.html#custom-theme-examples'
+                            href='http://docs.arabot-wassl.com/help/settings/theme-colors.html#custom-theme-examples'
                             location='user_settings_theme'
                         >
                             <FormattedMessage
@@ -249,7 +249,7 @@ export default class ThemeSetting extends React.PureComponent<Props, State> {
                                 id='applyThemeToAllTeams'
                                 type='checkbox'
                                 checked={this.state.applyToAllTeams}
-                                onChange={(e) => this.setState({applyToAllTeams: e.target.checked})}
+                                onChange={(e) => this.setState({ applyToAllTeams: e.target.checked })}
                             />
                             <FormattedMessage
                                 id='user.settings.display.theme.applyToAllTeams'

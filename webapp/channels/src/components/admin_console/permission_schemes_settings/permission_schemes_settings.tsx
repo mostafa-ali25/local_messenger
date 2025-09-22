@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -148,7 +148,7 @@ export default class PermissionSchemesSettings extends React.PureComponent<Props
                         values={{
                             link: (chunks) => (
                                 <ExternalLink
-                                    href='https://docs.mattermost.com/administration/config-settings.html#jobs'
+                                    href='https://docs.arabot.io/administration/config-settings.html#jobs'
                                     location='permission_scheme_settings'
                                 >
                                     {chunks}

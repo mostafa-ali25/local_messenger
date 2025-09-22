@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -15,7 +15,7 @@ const SECTION_NONE = (
         <td>
             <FormattedMessage
                 id='admin.connectionSecurityNoneDescription'
-                defaultMessage='Mattermost will connect over an insecure connection.'
+                defaultMessage='Wassl will connect over an insecure connection.'
             />
         </td>
     </tr>
@@ -32,7 +32,7 @@ const SECTION_TLS = (
         <td>
             <FormattedMessage
                 id='admin.connectionSecurityTlsDescription'
-                defaultMessage='Encrypts the communication between Mattermost and your server.'
+                defaultMessage='Encrypts the communication between Wassl and your server.'
             />
         </td>
     </tr>
@@ -110,7 +110,7 @@ export const WEBSERVER_MODE_HELP_TEXT = (
                     <td>
                         <FormattedMessage
                             id='admin.webserverModeGzipDescription'
-                            defaultMessage='The Mattermost server will serve static files compressed with gzip.'
+                            defaultMessage='The Wassl server will serve static files compressed with gzip.'
                         />
                     </td>
                 </tr>
@@ -124,7 +124,7 @@ export const WEBSERVER_MODE_HELP_TEXT = (
                     <td>
                         <FormattedMessage
                             id='admin.webserverModeUncompressedDescription'
-                            defaultMessage='The Mattermost server will serve static files uncompressed.'
+                            defaultMessage='The Wassl server will serve static files uncompressed.'
                         />
                     </td>
                 </tr>
@@ -138,7 +138,7 @@ export const WEBSERVER_MODE_HELP_TEXT = (
                     <td>
                         <FormattedMessage
                             id='admin.webserverModeDisabledDescription'
-                            defaultMessage='The Mattermost server will not serve static files.'
+                            defaultMessage='The Wassl server will not serve static files.'
                         />
                     </td>
                 </tr>

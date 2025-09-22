@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -17,13 +17,13 @@ const CustomTermsOfServiceFeatureDiscovery: React.FC = () => {
             minimumSKURequiredForFeature={LicenseSkus.Enterprise}
             title={defineMessage({
                 id: 'admin.custom_terms_of_service_feature_discovery.title',
-                defaultMessage: 'Create custom terms of service with Mattermost Enterprise',
+                defaultMessage: 'Create custom terms of service with Wassl Enterprise',
             })}
             copy={defineMessage({
                 id: 'admin.custom_terms_of_service_feature_discovery.copy',
-                defaultMessage: 'Create your own terms of service that new users must accept before accessing your Mattermost instance on desktop, web, or mobile.',
+                defaultMessage: 'Create your own terms of service that new users must accept before accessing your Wassl instance on desktop, web, or mobile.',
             })}
-            learnMoreURL='https://docs.mattermost.com/cloud/cloud-administration/custom-terms-of-service.html'
+            learnMoreURL='https://docs.arabot.io/cloud/cloud-administration/custom-terms-of-service.html'
             featureDiscoveryImage={
                 <CustomTermsOfServiceSVG
                     width={289}

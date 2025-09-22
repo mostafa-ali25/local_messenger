@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -18,10 +18,10 @@ const TeamEdition: React.FC<TeamEditionProps> = ({openEELicenseModal, currentPla
                 {currentPlan}
             </div>
             <hr/>
-            <div>
-                <p>{'When using Mattermost Team Edition, the software is offered under a Mattermost MIT Compiled License. See MIT-COMPILED-LICENSE.md in your root install directory for details.'}</p>
+            {/* <div>
+                <p>{'When using Wassl Team Edition, the software is offered under a Wassl MIT Compiled License. See MIT-COMPILED-LICENSE.md in your root install directory for details.'}</p>
                 <p>
-                    {'When using Mattermost Enterprise Edition, the software is offered under a commercial license. See '}
+                    {'When using Wassl Enterprise Edition, the software is offered under a commercial license. See '}
                     <a
                         role='button'
                         onClick={openEELicenseModal}
@@ -32,7 +32,7 @@ const TeamEdition: React.FC<TeamEditionProps> = ({openEELicenseModal, currentPla
                     {' for “Enterprise Edition License” for details.'}
                 </p>
                 <p>{'See NOTICE.txt for information about open source software used in the system.'}</p>
-            </div>
+            </div> */}
         </div>
     );
 };

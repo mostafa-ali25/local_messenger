@@ -1,0 +1,27 @@
+.migrations-table__table {
+  overflow: auto;
+  width: 100%;
+  min-height: 100px;
+  max-height: 240px;
+  padding: 5px;
+  border: gray;
+  margin: 20px 0 10px;
+  background-color: white;
+}
+
+.migrations-table .table > thead > tr > th,
+.migrations-table .table > tbody > tr > th,
+.migrations-table .table > tfoot > tr > th,
+.migrations-table .table > thead > tr > td,
+.migrations-table .table > tbody > tr > td,
+.migrations-table .table > tfoot > tr > td {
+  border-top: none;
+}
+.migrations-table .table > thead > tr > th {
+  border-bottom: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.16);
+}
+.migrations-table .help-text {
+  padding: 10px 16px;
+  background: rgba(var(--sys-center-channel-color-rgb), 0.04);
+  color: var(--sys-center-channel-color);
+}/*# sourceMappingURL=migrations_table.css.map */

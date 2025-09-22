@@ -1,0 +1,24 @@
+.DataRetentionSettings .JobSelectTime {
+  display: inline-block;
+  width: 80px;
+  margin: -10px 8px -10px;
+}
+.DataRetentionSettings span.JobSelectedtime {
+  margin: 0 8px;
+}
+.DataRetentionSettings .datagrid-menuwrapper {
+  z-index: 999999;
+}
+.DataRetentionSettings a.EditJobTime {
+  font-weight: 600;
+  opacity: 1;
+}
+.DataRetentionSettings .actionIcon {
+  flex-grow: 0.15;
+}
+.DataRetentionSettings input:-webkit-autofill,
+.DataRetentionSettings input:-webkit-autofill:hover,
+.DataRetentionSettings input:-webkit-autofill:focus,
+.DataRetentionSettings input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px var(--sys-center-channel-bg) inset;
+}/*# sourceMappingURL=data_retention_settings.css.map */

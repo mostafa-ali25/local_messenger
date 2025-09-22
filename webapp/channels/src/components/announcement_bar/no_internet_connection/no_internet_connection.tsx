@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -34,7 +34,7 @@ const NoInternetConnection: React.FC<NoInternetConnectionProps> = (props: NoInte
                 <span className='noInternetConnection__contactSupport'>
                     <FormattedMessage
                         id='announcement_bar.warn.contact_support_text'
-                        defaultMessage='To renew your license, contact support at support@mattermost.com.'
+                        defaultMessage='To renew your license, contact support at support@arabot.io.'
                     />
                 </span>
                 <span className='noInternetConnection__emailUs'>
@@ -44,7 +44,7 @@ const NoInternetConnection: React.FC<NoInternetConnectionProps> = (props: NoInte
                         values={{
                             a: (chunks: string) => (
                                 <ExternalLink
-                                    href='mailto:support@mattermost.com'
+                                    href='mailto:support@arabot.io'
                                     location='announcement_bar'
                                 >
                                     {chunks}

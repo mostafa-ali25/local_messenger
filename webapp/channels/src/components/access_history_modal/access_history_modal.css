@@ -1,0 +1,4 @@
+.access-history-modal .table thead > tr > th,
+.access-history-modal .table tbody > tr > td {
+  border-color: rgba(var(--center-channel-color-rgb), 0.12);
+}/*# sourceMappingURL=access_history_modal.css.map */

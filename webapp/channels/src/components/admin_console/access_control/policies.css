@@ -1,0 +1,137 @@
+.PolicyTable {
+  overflow: auto;
+}
+.PolicyTable .DataGrid {
+  padding: 0;
+  background-color: rgba(var(--sys-white-rgb), 0.04);
+}
+.PolicyTable .DataGrid_search {
+  height: 4em;
+  border-bottom: none;
+}
+.PolicyTable .DataGrid_searchBar {
+  margin-left: 0 !important;
+}
+.PolicyTable .DataGrid_header {
+  padding-left: 12px;
+  font-size: 1em;
+  font-weight: 600;
+}
+.PolicyTable .DataGrid_header .DataGrid_cell {
+  display: flex;
+}
+.PolicyTable .DataGrid_header .DataGrid_cell[data-field=name] {
+  justify-content: flex-start;
+}
+.PolicyTable .DataGrid_header .DataGrid_cell[data-field=resources] {
+  display: flex;
+  align-items: left;
+  justify-content: flex-start;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row {
+  display: flex;
+  min-height: 40px;
+  padding-left: 12px !important;
+  border-left: none;
+  background-color: rgba(var(--sys-white-rgb), 0.04);
+  cursor: pointer;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row:hover {
+  border-left: none;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-name {
+  width: 100%;
+  padding: 10px 0;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-resources {
+  width: 100%;
+  padding: 10px 0;
+  text-align: left;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-actions {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  padding-right: 8px;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-menu-button {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: rgba(var(--center-channel-color-rgb), 0.56);
+  cursor: pointer;
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-menu-button:hover {
+  background: rgba(var(--center-channel-color-rgb), 0.08);
+  color: rgba(var(--center-channel-color-rgb), 0.72);
+}
+.PolicyTable .DataGrid .DataGrid_rows .DataGrid_row .policy-menu-button .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 18px;
+}
+.PolicyTable .DataGrid_footer {
+  border-bottom: 0;
+}
+.PolicyTable .policy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.PolicyTable .policy-header-text h1 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.PolicyTable .policy-header-text p {
+  margin: 0;
+  color: rgba(63, 67, 80, 0.72);
+}
+.PolicyTable .policy-header .btn-primary {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  gap: 8px;
+}
+.PolicyTable .policy-header .btn-primary .icon {
+  font-size: 18px;
+}
+.PolicyTable .action-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 16px;
+}
+.PolicyTable .action-wrapper .icon-button {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: rgba(63, 67, 80, 0.72);
+  cursor: pointer;
+}
+.PolicyTable .action-wrapper .icon-button:hover {
+  background-color: rgba(63, 67, 80, 0.08);
+  color: rgba(63, 67, 80, 0.8);
+}
+.PolicyTable .action-wrapper .icon-button .icon {
+  font-size: 18px;
+}
+
+.actions-column {
+  justify-content: flex-end !important;
+  text-align: right;
+}/*# sourceMappingURL=policies.css.map */

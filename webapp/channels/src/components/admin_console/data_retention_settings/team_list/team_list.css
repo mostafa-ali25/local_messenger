@@ -1,0 +1,17 @@
+.PolicyTeamsList .TeamList__nameColumn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+.PolicyTeamsList .TeamList__nameColumn .TeamList__lowerOpacity .TeamIcon {
+  background-color: rgba(var(--sys-center-channel-color-rgb), 0.16);
+}
+.PolicyTeamsList .TeamList__nameColumn .TeamList__nameText {
+  padding-left: 12px;
+}
+.PolicyTeamsList .TeamList__actionColumn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+}/*# sourceMappingURL=team_list.css.map */

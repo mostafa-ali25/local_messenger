@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import React from 'react';
@@ -87,7 +87,7 @@ describe('components/MessageExportSettings', () => {
                     CustomerType: 'A10',
                     SMTPUsername: 'globalRelayUser',
                     SMTPPassword: 'globalRelayPassword',
-                    EmailAddress: 'globalRelay@mattermost.com',
+                    EmailAddress: 'globalRelay@arabot.io',
                     CustomSMTPServerName: '',
                     CustomSMTPPort: '25',
                 },
@@ -118,7 +118,7 @@ describe('components/MessageExportSettings', () => {
         expect(wrapper.find('#globalRelayCustomerType').prop('value')).toBe('A10');
         expect(wrapper.find('#globalRelaySMTPUsername').prop('value')).toBe('globalRelayUser');
         expect(wrapper.find('#globalRelaySMTPPassword').prop('value')).toBe('globalRelayPassword');
-        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@mattermost.com');
+        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@arabot.io');
     });
 
     test('should match snapshot, enabled, globalrelay', () => {
@@ -133,7 +133,7 @@ describe('components/MessageExportSettings', () => {
                     CustomerType: 'A10',
                     SMTPUsername: 'globalRelayUser',
                     SMTPPassword: 'globalRelayPassword',
-                    EmailAddress: 'globalRelay@mattermost.com',
+                    EmailAddress: 'globalRelay@arabot.io',
                     CustomSMTPServerName: '',
                     CustomSMTPPort: '25',
                 },
@@ -164,7 +164,7 @@ describe('components/MessageExportSettings', () => {
         expect(wrapper.find('#globalRelayCustomerType').prop('value')).toBe('A10');
         expect(wrapper.find('#globalRelaySMTPUsername').prop('value')).toBe('globalRelayUser');
         expect(wrapper.find('#globalRelaySMTPPassword').prop('value')).toBe('globalRelayPassword');
-        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@mattermost.com');
+        expect(wrapper.find('#globalRelayEmailAddress').prop('value')).toBe('globalRelay@arabot.io');
     });
 });
 

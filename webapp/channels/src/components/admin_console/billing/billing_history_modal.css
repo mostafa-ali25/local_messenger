@@ -1,0 +1,30 @@
+.CloudBillingHistoryModal {
+  top: 50%;
+  left: 50%;
+  border-radius: 8px;
+  overflow-y: hidden !important;
+  transform: translate(-50%, -50%);
+}
+.CloudBillingHistoryModal .modal-content {
+  padding: 24px 32px;
+}
+.CloudBillingHistoryModal .modal-content .modal-header {
+  padding: 0;
+  border: none;
+  background: #fff !important;
+  background-color: #fff !important;
+}
+.CloudBillingHistoryModal .modal-content .modal-header .modal-title {
+  color: #3f4350;
+  font-size: 22px;
+  font-weight: semibold;
+}
+.CloudBillingHistoryModal .modal-content .modal-body {
+  padding: 0;
+}
+.CloudBillingHistoryModal .modal-content .modal-body .BillingHistory__table {
+  border-radius: 8px;
+}
+.CloudBillingHistoryModal .modal-content .close {
+  color: rgba(63, 67, 80, 0.75) !important;
+}/*# sourceMappingURL=billing_history_modal.css.map */

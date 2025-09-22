@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 /* eslint-disable max-lines */
@@ -764,7 +764,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 })}
                 titleAdminPreTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleAdminPreTrial',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with Wassl Professional',
                 })}
                 messageAdminPreTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageAdminPreTrial',
@@ -772,7 +772,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 })}
                 titleAdminPostTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleAdminPostTrial',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with Wassl Professional',
                 })}
                 messageAdminPostTrial={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageAdminPostTrial',
@@ -781,12 +781,12 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                 )}
                 titleEndUser={this.props.intl.formatMessage({
                     id: 'user.settings.notifications.keywordsWithHighlight.userModal.titleEndUser',
-                    defaultMessage: 'Highlight keywords without notifications with Mattermost Professional',
+                    defaultMessage: 'Highlight keywords without notifications with Wassl Professional',
                 })}
                 messageEndUser={this.props.intl.formatMessage(
                     {
                         id: 'user.settings.notifications.keywordsWithHighlight.userModal.messageEndUser',
-                        defaultMessage: 'Get the ability to passively highlight keywords that you care about.{br}{br}Request your admin to upgrade to Mattermost Professional to access this feature.',
+                        defaultMessage: 'Get the ability to passively highlight keywords that you care about.{br}{br}Request your admin to upgrade to Wassl Professional to access this feature.',
                     },
                     {
                         br: <br/>,
@@ -1028,24 +1028,24 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                                 defaultMessage='Notifications'
                             />
                         }
-                        info={
-                            <FormattedMessage
-                                id='user.settings.notifications.learnMore'
-                                defaultMessage='<a>Learn more about notifications</a>'
-                                values={{
-                                    a: (chunks: string) => ((
-                                        <ExternalLink
-                                            location='user_settings_notifications'
-                                            href='https://mattermost.com/pl/about-notifications'
-                                            className='btn btn-link'
-                                        >
-                                            <LightbulbOutlineIcon className='circular-border'/>
-                                            <span>{chunks}</span>
-                                        </ExternalLink>
-                                    )),
-                                }}
-                            />
-                        }
+                        // info={
+                        //     <FormattedMessage
+                        //         id='user.settings.notifications.learnMore'
+                        //         defaultMessage='<a>Learn more about notifications</a>'
+                        //         values={{
+                        //             a: (chunks: string) => ((
+                        //                 <ExternalLink
+                        //                     location='user_settings_notifications'
+                        //                     href='https://arabot.io/pl/about-notifications'
+                        //                     className='btn btn-link'
+                        //                 >
+                        //                     <LightbulbOutlineIcon className='circular-border'/>
+                        //                     <span>{chunks}</span>
+                        //                 </ExternalLink>
+                        //             )),
+                        //         }}
+                        //     />
+                        // }
                     />
                     <div className='divider-dark first'/>
                     <DesktopAndMobileNotificationSettings
@@ -1126,7 +1126,7 @@ class NotificationsTab extends React.PureComponent<Props, State> {
                             {keywordsWithHighlightSection}
                         </>
                     )}
-                    <SendTestNotificationNotice adminMode={this.props.adminMode}/>
+                    {/* <SendTestNotificationNotice adminMode={this.props.adminMode}/> */}
                 </div>
             </div>
 

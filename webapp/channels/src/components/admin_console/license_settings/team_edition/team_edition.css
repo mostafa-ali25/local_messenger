@@ -1,0 +1,44 @@
+.TeamEditionRightPanel .svg-image {
+  text-align: center;
+}
+.TeamEditionRightPanel .svg-image svg {
+  margin: 0 auto 24px auto;
+}
+.TeamEditionRightPanel .upgrade-title {
+  margin: 10px 0;
+  color: #3f4350;
+  font-family: Metropolis;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+.TeamEditionRightPanel .advantages-list {
+  margin: 7px 0;
+  font-size: 12px;
+  line-height: 16px;
+}
+.TeamEditionRightPanel .advantages-list .item {
+  margin: 10px 0;
+}
+.TeamEditionRightPanel .advantages-list .item i {
+  margin-right: 5px;
+}
+.TeamEditionRightPanel .advantages-list :last-child {
+  color: rgba(63, 69, 80, 0.64);
+}
+.TeamEditionRightPanel button {
+  width: 100%;
+  border-radius: 4px;
+  margin: 5px auto;
+}
+.TeamEditionRightPanel .upgrade-error {
+  margin-top: 10px;
+}
+
+.TeamEditionLeftPanel .title {
+  color: #3f4350;
+  font-family: Metropolis;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+}/*# sourceMappingURL=team_edition.css.map */

@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import MuiMenuItem from '@mui/material/MenuItem';
@@ -112,7 +112,7 @@ Props,
 
 /**
  * To be used as a child of Menu component.
- * Checkout Compass's Menu Item(compass.mattermost.com) for terminology, styling and usage guidelines.
+ * Checkout Compass's Menu Item(compass.arabot.io) for terminology, styling and usage guidelines.
  *
  * @example <caption>Using a menu in a component</caption>
  * <Menu.Container>

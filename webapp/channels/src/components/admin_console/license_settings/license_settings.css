@@ -1,0 +1,61 @@
+.purchase-card {
+  display: flex;
+}
+
+.top-wrapper {
+  display: flex;
+}
+.top-wrapper .left-panel {
+  width: 568px;
+}
+.top-wrapper .left-panel .panel-card {
+  padding: 28px 32px;
+  border: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.08);
+  border-radius: 4px;
+  background: var(--sys-center-channel-bg);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08);
+}
+.top-wrapper .right-panel {
+  width: 332px;
+  margin-left: 20px;
+}
+.top-wrapper .right-panel .panel-card {
+  padding: 28px 32px;
+  border: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.08);
+  border-radius: 4px;
+  background: var(--sys-center-channel-bg);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08);
+}
+.top-wrapper .terms-and-policy {
+  margin-top: 15px;
+}
+.top-wrapper .compare-plans-text {
+  margin-top: 15px;
+}
+
+.banner-start-trial .license-trial-legal-terms {
+  color: #3f4350;
+}
+
+.admin-console__banner_section {
+  margin-bottom: 20px;
+}
+.admin-console__banner_section:empty {
+  margin-bottom: 0px;
+}
+.admin-console__banner_section .AlertBanner:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.current-plan-legend {
+  margin: 10px 0 20px 0;
+  color: #3db887;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 14px;
+}
+.current-plan-legend i {
+  margin-right: 5px;
+  margin-left: -5px;
+}/*# sourceMappingURL=license_settings.css.map */

@@ -1,0 +1,126 @@
+.UploadLicenseModal .modal-header {
+  border-bottom: none !important;
+  background: none !important;
+}
+.UploadLicenseModal .modal-header button.close span {
+  color: rgba(63, 67, 80, 0.75) !important;
+}
+.UploadLicenseModal .modal-body {
+  padding-top: 0 !important;
+  padding-bottom: 24px !important;
+}
+.UploadLicenseModal .content-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.UploadLicenseModal .content-body .svg-image {
+  margin-bottom: 15px;
+}
+.UploadLicenseModal .content-body .hands-svg {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+.UploadLicenseModal .content-body .title {
+  margin: 10px 0;
+  color: #3f4350;
+  font-family: Metropolis;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+}
+.UploadLicenseModal .content-body .subtitle {
+  width: 90%;
+  color: #3f4350;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 20px;
+  text-align: center;
+}
+.UploadLicenseModal .content-body .file-upload {
+  width: 90%;
+  padding: 12px;
+  border: 1px solid rgba(63, 67, 80, 0.32);
+  border-radius: 4px;
+  margin-top: 15px;
+}
+.UploadLicenseModal .content-body .file-upload__titleSection {
+  color: rgba(63, 67, 80, 0.75);
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 16px;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file-name-section {
+  display: flex;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file-name-section svg {
+  margin-right: 5px;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file-name-section .file-size {
+  margin-left: 20px;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file__upload {
+  position: relative;
+  display: flex;
+  align-self: flex-end;
+  margin-left: auto;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file__upload a {
+  color: #1c58d9;
+  font-weight: 600;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file__upload input {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding-left: 100%;
+  cursor: pointer;
+}
+.UploadLicenseModal .content-body .file-upload__inputSection .file__upload input[disabled] {
+  cursor: not-allowed;
+}
+.UploadLicenseModal .content-body .serverError {
+  display: flex;
+  width: 90%;
+  margin-top: 5px;
+  color: var(--error-text);
+  float: left;
+}
+.UploadLicenseModal .content-body .serverError i {
+  display: inline;
+  margin-right: 5px;
+}
+.UploadLicenseModal .content-body .serverError span.server-error-text {
+  display: inline-flex;
+}
+.UploadLicenseModal .content-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.UploadLicenseModal .content-footer button {
+  height: 48px;
+  padding: 5px 24px;
+  border: 0 !important;
+  border-radius: 4px;
+  margin-top: 15px !important;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 18px;
+}
+.UploadLicenseModal .modal-footer {
+  border-top: none !important;
+  background: none !important;
+}/*# sourceMappingURL=upload_license_modal.css.map */

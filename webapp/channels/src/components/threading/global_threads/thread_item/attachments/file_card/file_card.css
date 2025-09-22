@@ -1,0 +1,50 @@
+.file_card {
+  display: flex;
+  width: 300px;
+  height: 40px;
+  flex-direction: row;
+  align-items: center;
+  padding: 0 6px;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+  border-radius: 4px;
+  margin: 0 2px;
+  color: var(--center-channel-color);
+}
+.file_card__name {
+  overflow: hidden;
+  min-width: 0;
+  flex-shrink: 1;
+  margin-right: 4px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.file_card__size {
+  flex-shrink: 0;
+  margin-left: auto;
+  color: rgba(var(--center-channel-color-rgb), 0.75);
+  font-size: 12px;
+}
+.file_card__image {
+  min-width: 28px;
+  max-width: 28px;
+  min-height: 28px;
+  max-height: 28px;
+  border-radius: 2px;
+  margin-right: 8px;
+}
+.file_card__attachment {
+  margin-right: 4px;
+  color: rgba(var(--center-channel-color-rgb), 0.5);
+}
+.file_card__attachment[class*=text] {
+  color: rgba(var(--center-channel-color-rgb), 0.5);
+}
+.file_card__attachment[class*=excel] {
+  color: #1ca660;
+}
+.file_card__attachment[class*=pdf], .file_card__attachment[class*=powerpoint] {
+  color: #ed522a;
+}
+.file_card__attachment[class*=generic], .file_card__attachment[class*=code], .file_card__attachment[class*=image], .file_card__attachment[class*=audio], .file_card__attachment[class*=video], .file_card__attachment[class*=word], .file_card__attachment[class*=patch], .file_card__attachment[class*=svg] {
+  color: #338aff;
+}/*# sourceMappingURL=file_card.css.map */

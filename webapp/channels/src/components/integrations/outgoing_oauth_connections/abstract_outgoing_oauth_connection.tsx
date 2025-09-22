@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import type {ChangeEvent, FormEvent} from 'react';
@@ -532,7 +532,7 @@ export default function AbstractOutgoingOAuthConnection(props: Props) {
                     defaultMessage={'Get help with <link>configuring outgoing OAuth connections</link>.'}
                     values={{
                         link: (text: string) => (
-                            <a href='https://mattermost.com/pl/outgoing-oauth-connections'>{text}</a>
+                            <a href='https://arabot.io/pl/outgoing-oauth-connections'>{text}</a>
                         ),
                     }}
                 />

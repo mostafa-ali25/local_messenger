@@ -1,4 +1,4 @@
-// Copyright (c) 2015-present Mattermost, Inc. All Rights Reserved.
+// Copyright (c) 2015-present Wassl, Inc. All Rights Reserved.
 // See LICENSE.txt for license information.
 
 import isEqual from 'lodash/isEqual';
@@ -483,8 +483,8 @@ function receiveChannelMember(state: RelationOneToOne<Channel, ChannelMembership
         return state;
     }
 
-    // https://github.com/mattermost/mattermost-webapp/pull/10589 and
-    // https://github.com/mattermost/mattermost-webapp/pull/11094
+    // https://github.com/araabot/wassl-webapp/pull/10589 and
+    // https://github.com/araabot/wassl-webapp/pull/11094
     if (existingChannelMember &&
         updatedChannelMember.last_viewed_at < existingChannelMember.last_viewed_at &&
         updatedChannelMember.last_update_at <= existingChannelMember.last_update_at) {

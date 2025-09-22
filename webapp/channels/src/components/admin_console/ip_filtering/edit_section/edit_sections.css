@@ -1,0 +1,262 @@
+.EditSection {
+  width: 920px;
+  height: auto;
+  max-height: 100%;
+  border: 1px solid rgba(var(--center-channel-color-rgb), 0.08);
+  border-radius: 4px;
+  background: var(--center-channel-bg);
+  box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.08);
+}
+.EditSection .TableSectionContent {
+  display: inline-flex;
+  width: 100%;
+  flex-direction: column;
+  padding: 20px;
+}
+.EditSection .TableSectionContent .Table {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: flex-start;
+}
+.EditSection .TableSectionContent .Table .HeaderRow {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--center-channel-color-16, rgba(63, 67, 80, 0.16));
+  background-color: #f5f5f5;
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 600;
+  gap: 10px;
+  line-height: 20px;
+}
+.EditSection .TableSectionContent .Table .HeaderRow .FilterName,
+.EditSection .TableSectionContent .Table .HeaderRow .IpAddressRange {
+  color: #3f4350;
+  font-family: "Open Sans";
+  font-size: 14px;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+.EditSection .TableSectionContent .Table .HeaderRow .FilterName {
+  width: 291px;
+  font-weight: 600;
+}
+.EditSection .TableSectionContent .Table .HeaderRow .IpAddressRange {
+  flex: 1 1 0;
+}
+.EditSection .TableSectionContent .Table .Row {
+  display: inline-flex;
+  height: 40px;
+  align-items: center;
+  align-self: stretch;
+  justify-content: flex-start;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--center-channel-color-8, rgba(63, 67, 80, 0.08));
+  background: #fff;
+  gap: 10px;
+}
+.EditSection .TableSectionContent .Table .Row .FilterName,
+.EditSection .TableSectionContent .Table .Row .IpAddressRange {
+  color: #3f4350;
+  font-family: "Open Sans";
+  font-size: 14px;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+.EditSection .TableSectionContent .Table .Row .FilterName {
+  width: 291px;
+}
+.EditSection .TableSectionContent .Table .Row .IpAddressRange {
+  flex: 1 1 0;
+}
+.EditSection .TableSectionContent .Table .Row .Actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.EditSection .TableSectionContent .Table .Row .Actions > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 4px;
+}
+.EditSection .TableSectionContent .Table .Row .Actions > div:hover {
+  background: var(--center-channel-color-8, rgba(63, 67, 80, 0.08));
+}
+.EditSection .TableSectionContent .Table .Row .Actions > div.edit {
+  color: var(--center-channel-color-72, rgba(63, 67, 80, 0.72));
+}
+.EditSection .TableSectionContent .Table .Row .Actions > div.delete {
+  color: var(--error-text, rgb(210, 75, 78));
+}
+.EditSection .NoFilters {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+}
+.EditSection .NoFilters .Title {
+  color: var(--center-channel-color, #3f4350);
+  font-family: Metropolis;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px;
+  text-align: center;
+}
+.EditSection .NoFilters .Subtitle {
+  max-width: 320px;
+  margin-top: 8px;
+  color: var(--center-channel-color-72, rgba(63, 67, 80, 0.72));
+  font-family: Open Sans;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+}
+.EditSection .NoFilters .Subtitle .Button {
+  display: inline;
+  height: 20px;
+  padding: 0;
+  background: none;
+  color: var(--link-color, #1c58d9);
+  font-family: Open Sans;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: center;
+}
+.EditSection .NoFilters .Subtitle .Button:hover {
+  cursor: pointer;
+}
+.EditSection .AllowedIPAddressesSection {
+  display: inline-flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: flex-start;
+  padding: 24px 32px;
+  border-bottom: 1px solid rgba(63, 67, 80, 0.12);
+  gap: 24px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent {
+  display: inline-flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: flex-start;
+  gap: 32px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent .TitleSubtitle {
+  display: inline-flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent .TitleSubtitle .Title {
+  color: #3f4350;
+  font-family: Metropolis;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  word-wrap: break-word;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent .TitleSubtitle .Subtitle {
+  align-self: stretch;
+  color: #3f4350;
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent .AddIPFilterButton {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  border: none;
+  background: none;
+  gap: 16px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .HeaderContent .AddIPFilterButton .Button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #1c58d9;
+  color: #fff;
+  gap: 10px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel {
+  display: inline-flex;
+  width: 856px;
+  justify-content: flex-start;
+  padding: 16px;
+  border: 1px solid var(--error-text-16, rgba(210, 75, 78, 0.16));
+  border-radius: 4px;
+  background: var(--error-text-8, rgba(210, 75, 78, 0.08));
+  gap: 12px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Icon {
+  color: var(--error-text, #d24b4e);
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Content {
+  display: inline-flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-right: 24px;
+  gap: 8px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Content .Title {
+  align-self: stretch;
+  color: #3f4350;
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Content .Body {
+  align-self: stretch;
+  color: #3f4350;
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  word-wrap: break-word;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Content .Button {
+  display: inline;
+  height: 16px;
+  padding: 0;
+  padding-left: 2px;
+  background: none;
+  color: var(--button-bg, rgb(28, 88, 217));
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+.EditSection .AllowedIPAddressesSection .SectionHeaderContent .NotInRangeErrorPanel .Content .Button:hover {
+  cursor: pointer;
+}/*# sourceMappingURL=edit_sections.css.map */

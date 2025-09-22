@@ -1,0 +1,61 @@
+.AccessControlSyncJobTable {
+  overflow: auto;
+}
+.AccessControlSyncJobTable .policy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.AccessControlSyncJobTable .policy-header-text h1 {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.AccessControlSyncJobTable .policy-header-text p {
+  margin: 0;
+  color: rgba(63, 67, 80, 0.72);
+}
+.AccessControlSyncJobTable .policy-header .btn-primary {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  gap: 8px;
+}
+.AccessControlSyncJobTable .policy-header .btn-primary .icon {
+  font-size: 18px;
+}
+.AccessControlSyncJobTable .job-table__access-control .job-table__table {
+  max-height: 400px;
+  padding: 0px;
+  border: none;
+}
+.AccessControlSyncJobTable .job-table__access-control .table > thead > tr > th,
+.AccessControlSyncJobTable .job-table__access-control .table > tbody > tr > th,
+.AccessControlSyncJobTable .job-table__access-control .table > tfoot > tr > th,
+.AccessControlSyncJobTable .job-table__access-control .table > thead > tr > td,
+.AccessControlSyncJobTable .job-table__access-control .table > tbody > tr > td,
+.AccessControlSyncJobTable .job-table__access-control .table > tfoot > tr > td {
+  border-top: none;
+  padding-block: 10px;
+}
+.AccessControlSyncJobTable .job-table__access-control .table > thead > tr > th {
+  border-bottom: 1px solid rgba(var(--sys-center-channel-color-rgb), 0.16);
+  font-size: 1em;
+  font-weight: 600;
+}
+.AccessControlSyncJobTable .job-table__access-control .cancel-button-field {
+  width: 30px;
+}
+.AccessControlSyncJobTable .job-table__access-control .table-row {
+  min-height: 40px;
+  cursor: pointer;
+}
+.AccessControlSyncJobTable .DataGrid_footer {
+  border-bottom: 0;
+  color: rgba(var(--sys-center-channel-color-rgb), 0.56);
+}
+.AccessControlSyncJobTable .actions-column {
+  justify-content: flex-end !important;
+  text-align: right;
+}/*# sourceMappingURL=access_control_sync_job_table.css.map */

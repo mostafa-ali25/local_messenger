@@ -1,0 +1,25 @@
+.postBoxIndicator {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-inline: 24px;
+}
+.postBoxIndicator:has(div) {
+  padding-block: 8px;
+}
+.postBoxIndicator div {
+  padding: 0;
+}
+.postBoxIndicator span, .postBoxIndicator a {
+  text-wrap: nowrap;
+}
+.postBoxIndicator .userDisplayName {
+  position: relative;
+  top: 4px;
+  display: inline-block;
+  overflow: hidden;
+  max-width: 350px;
+  text-overflow: ellipsis;
+  text-wrap: nowrap;
+}/*# sourceMappingURL=style.css.map */
